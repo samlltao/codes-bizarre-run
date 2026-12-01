@@ -1,49 +1,92 @@
 @import "tailwindcss";
+@import "./pages.css";
 
-/* This site's stylesheet. It is the site's own file: its engineer writes the
-   design system here (the :root values, the base styles, anything else).
-   The platform ships no values and no base styles. The block below only
-   names Tailwind utilities after CSS variables (bg-accent → var(--accent),
-   rounded-control → var(--radius-control), …) so the site's own markup has
-   class names to use; a variable the site does not define paints nothing. Rename, extend or delete it as the design needs. */
-@theme inline {
-  --color-background: var(--background);
-  --color-surface: var(--surface);
-  --color-surface-alt: var(--surface-alt);
-  --color-foreground: var(--text);
-  --color-muted: var(--text-muted);
-  --color-line: var(--line);
-  --color-accent: var(--accent);
-  --color-accent-ink: var(--accent-ink);
-  --color-on-accent: var(--on-accent);
-  --color-accent-soft: var(--accent-soft);
-  --color-accent-line: var(--accent-line);
-  --color-secondary: var(--secondary);
-  --color-secondary-ink: var(--secondary-ink);
-  --color-secondary-soft: var(--secondary-soft);
-  --color-secondary-line: var(--secondary-line);
-  --color-ok: var(--ok);
-  --color-warn: var(--warn);
-  --color-bad: var(--bad);
-  --color-ok-ink: var(--ok-ink);
-  --color-warn-ink: var(--warn-ink);
-  --color-bad-ink: var(--bad-ink);
-  --color-ok-soft: var(--ok-soft);
-  --color-warn-soft: var(--warn-soft);
-  --color-bad-soft: var(--bad-soft);
-  --color-ok-line: var(--ok-line);
-  --color-warn-line: var(--warn-line);
-  --color-bad-line: var(--bad-line);
+:root {
+  --background: #eaf1f4;
+  --surface: #fff;
+  --surface-alt: #dce9ed;
+  --sea: #083d35;
+  --sea-deep: #062e28;
+  --sea-text: #ddf4eb;
+  --text: #102e2b;
+  --text-muted: #405b58;
+  --line: #607973;
+  --accent: #08634e;
+  --accent-hover: #075341;
+  --accent-pressed: #063f32;
+  --accent-ink: #07513f;
+  --on-accent: #fff;
+  --accent-soft: #ddf1e8;
+  --secondary-ink: #604115;
+  --secondary-soft: #f5e8ca;
+  --s1: 4px;
+  --s2: 8px;
+  --s3: 12px;
+  --s4: 16px;
+  --s5: 24px;
+  --s6: 32px;
+  --s7: 48px;
+  --s8: 64px;
+  --radius-card: 16px;
+  --radius-control: 8px;
+  --font-display: Sora, 'Avenir Next', system-ui, sans-serif;
+  --font-body: Manrope, 'Avenir Next', system-ui, sans-serif;
+}
 
-  --spacing-related: var(--space-related);
-  --spacing-group: var(--space-group);
-  --spacing-section: var(--space-section);
+html { scroll-padding-top: var(--s4); }
+body { background: var(--background); color: var(--text); font: 400 16px/1.55 var(--font-body); }
+:focus-visible { outline: 3px solid #007663; outline-offset: 3px; }
+[id] { scroll-margin-top: var(--s4); }
+a { color: var(--accent-ink); text-decoration: underline; text-underline-offset: .2em; }
+a:hover { color: var(--sea-deep); text-decoration-thickness: 2px; }
+a:active { color: var(--accent-pressed); }
+button, summary { cursor: pointer; }
+h1, h2, h3 { font-family: var(--font-display); font-weight: 700; letter-spacing: -.036em; line-height: 1.14; text-wrap: balance; }
+h1 { font-size: clamp(48px, 5vw, 64px); }
+h2 { font-size: 30px; }
+h3 { font-size: 20px; }
+p, li, dd, figcaption { text-wrap: pretty; }
+p, li, a, dd { overflow-wrap: anywhere; }
+small, figcaption, .revision { font-size: 14px; }
+strong { font-weight: 750; }
+.wrap { width: 100%; max-width: 1200px; margin-inline: auto; padding-inline: clamp(var(--s4), 4vw, var(--s6)); }
+.reading { max-width: 72ch; margin-inline: auto; }
+.lead { max-width: 76ch; font-weight: 550; text-wrap: balance; }
+.button, .primary-button { display: inline-flex; justify-content: center; align-items: center; min-height: 44px; padding: var(--s2) var(--s4); border: 1px solid transparent; border-radius: var(--radius-control); font-size: 16px; font-weight: 750; text-align: center; text-decoration: none; }
+.button--primary, .primary-button { color: var(--on-accent); background: var(--accent); }
+.button--primary:hover, .primary-button:hover { color: var(--on-accent); background: var(--accent-hover); }
+.button--primary:active, .primary-button:active { color: var(--on-accent); background: var(--accent-pressed); }
+.button--primary[aria-disabled="true"], .primary-button:disabled { color: var(--sea); background: #bdd9ce; border-color: #6c9387; }
+.text-action { display: inline-flex; align-items: center; min-height: 24px; font-weight: 700; }
+.skip-link { position: absolute; z-index: 5; left: var(--s4); top: var(--s3); padding: var(--s2) var(--s4); background: var(--surface); transform: translateY(-180%); }
+.skip-link:focus { transform: translateY(0); }
+.site-header { background: var(--sea-deep); color: var(--sea-text); }
+.site-header .wrap { display: flex; min-height: 68px; justify-content: space-between; align-items: center; gap: var(--s4); }
+.site-header a, .site-footer a, .hero a { color: inherit; }
+.site-header :focus-visible, .site-footer :focus-visible, .hero :focus-visible { outline-color: #a7f0d1; }
+.brand { display: inline-flex; align-items: center; gap: var(--s2); font: 700 16px/1.15 var(--font-display); text-decoration: none; }
+.brand img { flex: 0 0 auto; width: 36px; height: 36px; }
+.site-header nav ul { display: flex; gap: var(--s5); align-items: center; }
+.site-header nav a { display: flex; align-items: center; min-height: 44px; font-size: 14px; font-weight: 750; text-decoration: none; }
+.site-header nav a:is([aria-current], :hover) { text-decoration: underline; }
+.site-footer { background: var(--sea-deep); color: var(--sea-text); padding-block: var(--s7); }
+.site-footer .wrap { display: grid; grid-template-columns: minmax(0, 2fr) repeat(2, minmax(0, 1fr)); gap: var(--s6); }
+.site-footer p { max-width: 47ch; margin-top: var(--s3); font-size: 14px; }
+.site-footer nav p { margin: 0 0 var(--s2); color: white; font-weight: 750; }
+.site-footer nav ul { display: grid; gap: var(--s1); }
+.site-footer nav a { display: inline-flex; align-items: center; min-height: 32px; font-size: 14px; }
 
-  --text-display: var(--type-display);
-  --text-title: var(--type-title);
-  --text-heading: var(--type-heading);
-  --text-lead: var(--type-lead);
-
-  --radius-panel: var(--radius);
-  --radius-control: var(--radius-control);
+@media (max-width: 680px) {
+  h1 { font-size: clamp(34px, 10vw, 48px); }
+  h2 { font-size: 30px; }
+  .site-header .wrap { min-height: 56px; gap: var(--s3); }
+  .site-header nav ul { gap: var(--s3); }
+  .brand { font-size: 14px; }
+  .brand img { width: 30px; height: 30px; }
+  .site-footer { padding-block: var(--s6); }
+  .site-footer .wrap { grid-template-columns: repeat(2, minmax(0,1fr)); gap: var(--s5); }
+  .site-footer .wrap > :first-child { grid-column: 1 / -1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
 }

@@ -1022,7 +1022,7 @@
   "backendMode": "WORKER_REQUIRED"
 },
   "fontLinks": ["https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Sora:wght@400;700&display=swap"],
-  "ogImage": "/images/a-bizarre-run-game-thumbnail.png",
+  "ogImage": null,
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
   {

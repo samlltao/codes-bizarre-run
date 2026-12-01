@@ -1,3 +1,5 @@
+import { contact, purgeContact } from "./backend/contact.mjs";
+
 // CSP script-src (CSP_SCRIPT_SRC wrangler var):
 //   unset / anything else -> no script-src of either kind (the default). The
 //                            enforced header still carries base-uri,
@@ -114,7 +116,12 @@ export default {
   async fetch(request, env) {
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
-    const response = await env.ASSETS.fetch(request);
+    const path = new URL(request.url).pathname;
+    const response = path.startsWith("/api/")
+      ? /^(?:\/api\/_site\/contact)\/?$/.test(path)
+        ? await contact(request, env)
+        : Response.json({ error: "not_found" }, { status: 404, headers: { "Cache-Control": "no-store" } })
+      : await env.ASSETS.fetch(request);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);
     if (cacheControl) headers.set("Cache-Control", cacheControl);
@@ -152,5 +159,8 @@ export default {
     }
     const status = permanentRedirectStatus(response.status);
     return new Response(response.body, { status, statusText: status === response.status ? response.statusText : "Permanent Redirect", headers });
+  },
+  scheduled(event, env, ctx) {
+    ctx.waitUntil(purgeContact(env, event.scheduledTime));
   },
 };

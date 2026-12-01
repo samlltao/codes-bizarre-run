@@ -1,0 +1,118 @@
+'use client';
+
+import { useRef, useState, type FormEvent } from 'react';
+import { capabilityById, capabilityRunners } from '@/lib/capabilities';
+import type { PageTable } from '@/lib/content';
+import type { UiStrings } from '@/lib/ui-strings';
+import { CopyParagraphs, InlineCopy } from '@/components/site/InlineCopy';
+
+const toolId = 'code-lookup';
+const pageSize = 3;
+
+export function CodeLookup({ table, title, headingId, description, ui }: { table: PageTable; title: string; headingId: string; description: string; ui: UiStrings }) {
+  const input = useRef<HTMLInputElement>(null);
+  const [query, setQuery] = useState('');
+  const [matches, setMatches] = useState<Set<string> | null>(null);
+  const [searchFailed, setSearchFailed] = useState(false);
+  const [copied, setCopied] = useState<number | null>(null);
+  const [copyStatus, setCopyStatus] = useState('');
+  const rows = table.rows.map((row, index) => ({ row, index })).filter(({ row }) => !matches || matches.has(row.cells[0].toLowerCase()));
+  const [page, setPage] = useState(0);
+  const pageCount = Math.ceil(rows.length / pageSize);
+  const pageRows = rows.slice(page * pageSize, (page + 1) * pageSize);
+  const ready = Boolean(query.trim());
+
+  async function findCode(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    if (!ready) {
+      input.current?.focus();
+      return;
+    }
+    setSearchFailed(false);
+    setPage(0);
+    setCopied(null);
+    setCopyStatus('');
+    try {
+      const response = await capabilityRunners[toolId]({ query: query.trim() }, {
+        dataset: table,
+        params: capabilityById(toolId)?.params ?? {},
+      });
+      if (response.status !== 'success' && response.status !== 'empty') throw new Error('Lookup failed');
+      setMatches(new Set(response.table?.rows.map((row) => row.cells[0].toLowerCase())));
+    } catch {
+      setSearchFailed(true);
+      setMatches(null);
+    }
+  }
+
+  async function copyCode(code: string, index: number) {
+    setCopyStatus('');
+    try {
+      await navigator.clipboard.writeText(code);
+      setCopied(index);
+      setCopyStatus(`${code} ${ui.lookupCopied.toLowerCase()}`);
+    } catch {
+      setCopied(null);
+      setCopyStatus(ui.lookupCopyFailed);
+    }
+  }
+
+  const date = table.lastCheckedAt;
+  const checked = date ? new Intl.DateTimeFormat('en-US', { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(date)) : null;
+
+  return (
+    <div className="code-console" data-tool={toolId} data-capability={toolId} data-operation="dataset-query">
+      <div className="lookup-head">
+        <h2 id={headingId}>{title}</h2>
+        <form className="lookup-form" onSubmit={findCode}>
+          <div className="lookup-input">
+            <label className="sr-only" htmlFor="code-query">{ui.lookupLabel}</label>
+            <input ref={input} id="code-query" name="query" data-tool-input="query" type="search" placeholder={ui.lookupLabel} value={query} onChange={(event) => {
+              setQuery(event.target.value);
+              setSearchFailed(false);
+              if (!event.target.value.trim()) {
+                setMatches(null);
+                setPage(0);
+              }
+            }} autoComplete="off" autoCapitalize="off" spellCheck={false} />
+          </div>
+          <button data-tool-primary type="submit" aria-disabled={!ready} className="button button--primary">{ready ? ui.lookupAction : ui.lookupWaiting}</button>
+        </form>
+      </div>
+      {checked && <p className="lookup-date">{ui.lookupChecked} <time dateTime={date}>{checked}</time></p>}
+      <p className="sr-only" role="status">{copyStatus}</p>
+      <div className="lookup-results" data-tool-result>
+        {searchFailed && <p role="status" className="lookup-message">{ui.lookupUnavailable}</p>}
+        {matches && rows.length > 0 && <p className="sr-only" role="status">{ui.lookupMatch}: {rows.length}</p>}
+        {rows.length ? (
+          <table className="record-table">
+            <caption className="sr-only">{table.caption}</caption>
+            <thead><tr>{table.columns.map((column) => <th key={column} scope="col">{column}</th>)}<th scope="col"><span className="sr-only">{ui.lookupCopy}</span></th></tr></thead>
+            <tbody>{pageRows.map(({ row, index }) => (
+              <tr className="record" key={row.recordKey || row.cells[0]}>
+                {row.cells.map((cell, column) => column === 0 ? (
+                  <th key={column} scope="row" className="record-code"><code>{cell}</code></th>
+                ) : (
+                  <td key={column} data-column={table.columns[column]}>
+                    <InlineCopy text={cell} />
+                    {column === 2 && row.sourceUrl && <div className="record-sources">
+                      <a href={row.sourceUrl}>{ui.lookupSource}</a>
+                      {row.evidenceRefs?.includes('ev_160') && row.evidenceRefs.includes('ev_161') && <a href="https://beebom.com/a-bizarre-run-codes/">{ui.lookupOtherReport}</a>}
+                    </div>}
+                  </td>
+                ))}
+                <td className="record-action"><button type="button" className="copy-button" onClick={() => void copyCode(row.cells[0], index)} aria-label={copied === index ? ui.lookupCopied : ui.lookupCopyCode.replace('{code}', row.cells[0])}>{copied === index ? ui.lookupCopied : ui.lookupCopy}</button></td>
+              </tr>
+            ))}</tbody>
+          </table>
+        ) : <p className="lookup-message" role="status">{ui.lookupNoResult}</p>}
+        {pageCount > 1 && <div className="lookup-pages" role="group" aria-label={ui.lookupPages}>
+          <button type="button" className="copy-button" disabled={page === 0} onClick={() => setPage(page - 1)}>{ui.lookupPrevious}</button>
+          <p role="status">{ui.lookupPage.replace('{page}', String(page + 1)).replace('{total}', String(pageCount))}</p>
+          <button type="button" className="copy-button" disabled={page + 1 >= pageCount} onClick={() => setPage(page + 1)}>{ui.lookupNext}</button>
+        </div>}
+      </div>
+      <div className="lookup-note"><CopyParagraphs text={description} /></div>
+    </div>
+  );
+}
