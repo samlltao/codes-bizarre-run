@@ -1,7 +1,7 @@
 {
   "/images/a-bizarre-run-game-thumbnail.png": {
-    "width": 1880,
-    "height": 1160,
+    "width": 768,
+    "height": 432,
     "variants": [
       {
         "src": "/images/derived/a-bizarre-run-game-thumbnail.w480.avif",
@@ -9,28 +9,8 @@
         "format": "avif"
       },
       {
-        "src": "/images/derived/a-bizarre-run-game-thumbnail.w960.avif",
-        "width": 960,
-        "format": "avif"
-      },
-      {
-        "src": "/images/derived/a-bizarre-run-game-thumbnail.w1440.avif",
-        "width": 1440,
-        "format": "avif"
-      },
-      {
         "src": "/images/derived/a-bizarre-run-game-thumbnail.w480.webp",
         "width": 480,
-        "format": "webp"
-      },
-      {
-        "src": "/images/derived/a-bizarre-run-game-thumbnail.w960.webp",
-        "width": 960,
-        "format": "webp"
-      },
-      {
-        "src": "/images/derived/a-bizarre-run-game-thumbnail.w1440.webp",
-        "width": 1440,
         "format": "webp"
       }
     ]

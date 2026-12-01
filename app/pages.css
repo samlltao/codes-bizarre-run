@@ -37,6 +37,13 @@
 .home-section p + p, .document-section p + p, .terms-section p + p, .privacy-rights p + p { margin-top: var(--s3); }
 .copy-list { display: grid; gap: var(--s4); margin-top: var(--s5); }
 .copy-list li strong { display: block; margin-bottom: var(--s1); }
+.redeem-layout { display: grid; gap: var(--s5); }
+.redeem-artwork { margin: 0; max-width: 400px; }
+.redeem-artwork img { display: block; width: 100%; height: auto; border-radius: var(--radius-card); }
+.redeem-artwork figcaption { margin-top: var(--s2); font-size: .875rem; }
+@media (min-width: 900px) {
+  .redeem-layout { grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); align-items: center; gap: var(--s6); }
+}
 .guide-layout { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); align-items: center; gap: var(--s7); padding: var(--s6); border-radius: var(--radius-card); background: var(--surface-alt); }
 .guide-steps { display: grid; gap: var(--s4); list-style: decimal; padding-left: 1.35em; margin-top: var(--s5); }
 .guide-steps h3 { margin-bottom: var(--s1); }

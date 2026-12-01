@@ -21,6 +21,7 @@ export function CodeLookup({ table, title, headingId, description, ui }: { table
   const pageCount = Math.ceil(rows.length / pageSize);
   const pageRows = rows.slice(page * pageSize, (page + 1) * pageSize);
   const ready = Boolean(query.trim());
+  const state = searchFailed ? 'error' : !matches ? 'idle' : rows.length ? 'success' : 'empty';
 
   async function findCode(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -61,7 +62,7 @@ export function CodeLookup({ table, title, headingId, description, ui }: { table
   const checked = date ? new Intl.DateTimeFormat('en-US', { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(date)) : null;
 
   return (
-    <div className="code-console" data-tool={toolId} data-capability={toolId} data-operation="dataset-query">
+    <div className="code-console" data-tool={toolId} data-capability={toolId} data-operation="dataset-query" data-state={state}>
       <div className="lookup-head">
         <h2 id={headingId}>{title}</h2>
         <form className="lookup-form" onSubmit={findCode}>
@@ -76,12 +77,12 @@ export function CodeLookup({ table, title, headingId, description, ui }: { table
               }
             }} autoComplete="off" autoCapitalize="off" spellCheck={false} />
           </div>
-          <button data-tool-primary type="submit" aria-disabled={!ready} className="button button--primary">{ready ? ui.lookupAction : ui.lookupWaiting}</button>
+          <button data-tool-primary data-jtbd-action="run" type="submit" aria-disabled={!ready} className="button button--primary">{ready ? ui.lookupAction : ui.lookupWaiting}</button>
         </form>
       </div>
       {checked && <p className="lookup-date">{ui.lookupChecked} <time dateTime={date}>{checked}</time></p>}
       <p className="sr-only" role="status">{copyStatus}</p>
-      <div className="lookup-results" data-tool-result>
+      <div className="lookup-results" data-tool-result data-tool-output>
         {searchFailed && <p role="status" className="lookup-message">{ui.lookupUnavailable}</p>}
         {matches && rows.length > 0 && <p className="sr-only" role="status">{ui.lookupMatch}: {rows.length}</p>}
         {rows.length ? (

@@ -2,11 +2,14 @@ import { CodeLookup } from './CodeLookup';
 import type { NativeRouteProps } from './registry';
 import { SiteFooter, SiteHeader } from '@/components/site/SiteChrome';
 import { CopyParagraphs, InlineCopy } from '@/components/site/InlineCopy';
+import { imageDerivatives } from '@/lib/images';
 import { uiStringsFor } from '@/lib/ui-strings';
 
 export function HomePage({ route, content, config }: NativeRouteProps) {
   const ui = uiStringsFor(config.language);
   const { sections, faq, ctas } = content;
+  const artwork = content.hero;
+  const artworkImages = artwork ? imageDerivatives(artwork.src) : null;
 
   return (
     <>
@@ -35,7 +38,7 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
               {section.table ? (
                 <CodeLookup table={section.table} title={section.title} headingId={`${section.id}-heading`} description={section.body} ui={ui} />
               ) : (
-                <div className="reading">
+                <div className={section.id === 'redeem' && artwork ? 'redeem-layout' : 'reading'}>
                   <div>
                     <h2 id={`${section.id}-heading`}>{section.title}</h2>
                     <CopyParagraphs text={section.body} />
@@ -58,7 +61,28 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
                       <a key={href} className="button button--primary" href={href}>{label}</a>
                     ))}
                   </div>
-
+                  {section.id === 'redeem' && artwork && (
+                    <figure className="redeem-artwork">
+                      <picture>
+                        {artworkImages?.sources.map(({ type, srcSet }) => (
+                          <source key={type} type={type} srcSet={srcSet} sizes="(min-width: 900px) 400px, calc(100vw - 40px)" />
+                        ))}
+                        <img
+                          src={artwork.src}
+                          alt={artwork.alt}
+                          width={artworkImages?.width}
+                          height={artworkImages?.height}
+                          loading="lazy"
+                          decoding="async"
+                        />
+                      </picture>
+                      {artwork.credit && (
+                        <figcaption>
+                          {artwork.sourceUrl ? <a href={artwork.sourceUrl}>{artwork.credit}</a> : artwork.credit}
+                        </figcaption>
+                      )}
+                    </figure>
+                  )}
                 </div>
               )}
             </section>
