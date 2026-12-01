@@ -5,7 +5,7 @@ const reply = (status, data, headers = {}) => Response.json(data, {
 });
 const invalid = () => reply(400, { error: 'invalid_request' });
 
-async function readJson(request) {
+export async function readJson(request) {
   if (!request.body || Number(request.headers.get('Content-Length')) > limit) throw new Error('size');
   const reader = request.body.getReader();
   const bytes = new Uint8Array(limit);

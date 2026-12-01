@@ -1,5 +1,6 @@
 'use client';
 
+import { reportSiteEvent } from '../../lib/site-events';
 import { useState, type FormEvent } from 'react';
 import type { UiStrings } from '@/lib/ui-strings';
 
@@ -24,6 +25,7 @@ export function ContactForm({ ui }: { ui: UiStrings }) {
       if (!response.ok || result.ok !== true) throw new Error();
       form.reset();
       setStatus('sent');
+      reportSiteEvent('correction_submit', { action_type: 'correction_form' });
     } catch {
       setStatus('failed');
     }

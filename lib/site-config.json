@@ -6,358 +6,212 @@
   "language": "en",
   "locales": [],
   "routes": [
-  {
-    "path": "/",
-    "contentKey": "home",
-    "title": "Codes Bizarre Run: A Bizarre Run Codes",
-    "description": "Check A Bizarre Run codes, listed rewards, source conflicts, redemption steps, and each code’s status before you try it.",
-    "index": true,
-    "canonical": "/",
-    "navLabel": "A Bizarre Run Codes",
-    "role": "home",
-    "routeArchetype": "home_tool",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "59ce5f73ec9002cf6713c5e142352cef19378f0d8f33775f625d910489fc4a15",
-    "requiredStates": [
-      "empty",
-      "selected_or_uploaded",
-      "processing",
-      "success",
-      "validation_error",
-      "runtime_error",
-      "reset"
-    ],
-    "requiredActions": [
-      "select_or_upload",
-      "preview_source",
-      "start_or_confirm_processing",
-      "preview_result",
-      "download",
-      "replace_or_reset"
-    ],
-    "copyContractRef": "copy:98df177ec222f96529211539b85606cc7cbfb1310780a17a5fafc8aaec548ef6",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-01"
-  },
-  {
-    "path": "/contact/",
-    "contentKey": "contact",
-    "title": "Codes Bizarre Run Contact | Send a Report",
-    "description": "Send a message to Codes Bizarre Run about a code listing, a site issue, or a privacy request.",
-    "index": false,
-    "canonical": "/https://site.example/contact/",
-    "navLabel": "Codes Bizarre Run Contact | Send a Report",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/contact/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "b770f45ccb60e51058a6a8689eecbc951c52373be4a0ad93021e6be3587c8b98",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:7cf63db6a7dab2f4638962fcce34dcae311ad88fc44327c4006838ab62e74e81",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-01"
-  },
-  {
-    "path": "/privacy/",
-    "contentKey": "privacy",
-    "title": "Codes Bizarre Run Privacy",
-    "description": "See how Codes Bizarre Run handles contact messages and how to request deletion.",
-    "index": false,
-    "canonical": "/https://site.example/privacy/",
-    "navLabel": "Codes Bizarre Run Privacy",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/privacy/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "7b3dded164c2398f4738495cd4c47e7bfa3a63c9ef3c7e6f60be1099ce72ffb1",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:75e3df5e85dea97f6126a9ac36fa08fab01cacdfbf58fc18622402f62ef720ca",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-01"
-  },
-  {
-    "path": "/terms/",
-    "contentKey": "terms",
-    "title": "Codes Bizarre Run Terms",
-    "description": "Read the terms for using the Codes Bizarre Run code reference and its contact form.",
-    "index": false,
-    "canonical": "/https://site.example/terms/",
-    "navLabel": "Codes Bizarre Run Terms",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/terms/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "b6fcb020a9132ceb65888e25d36381b6071edfe83145f9e34d637758c27398ef",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:b3359dc30245fd87ef4abe016ad21c95055ae77cc80b61255e728721bd7e6155",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-01"
-  }
-],
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "Codes Bizarre Run: A Bizarre Run Codes",
+      "description": "Check A Bizarre Run codes, listed rewards, source conflicts, redemption steps, and each code’s status before you try it.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "A Bizarre Run Codes",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "59ce5f73ec9002cf6713c5e142352cef19378f0d8f33775f625d910489fc4a15",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:98df177ec222f96529211539b85606cc7cbfb1310780a17a5fafc8aaec548ef6",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-01"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "Codes Bizarre Run Contact | Send a Report",
+      "description": "Send a message to Codes Bizarre Run about a code listing, a site issue, or a privacy request.",
+      "index": false,
+      "canonical": "/https://site.example/contact/",
+      "navLabel": "Codes Bizarre Run Contact | Send a Report",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "b770f45ccb60e51058a6a8689eecbc951c52373be4a0ad93021e6be3587c8b98",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:7cf63db6a7dab2f4638962fcce34dcae311ad88fc44327c4006838ab62e74e81",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-01"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "Codes Bizarre Run Privacy",
+      "description": "See how Codes Bizarre Run handles contact messages and how to request deletion.",
+      "index": false,
+      "canonical": "/https://site.example/privacy/",
+      "navLabel": "Codes Bizarre Run Privacy",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/privacy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "7b3dded164c2398f4738495cd4c47e7bfa3a63c9ef3c7e6f60be1099ce72ffb1",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:75e3df5e85dea97f6126a9ac36fa08fab01cacdfbf58fc18622402f62ef720ca",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-01"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "Codes Bizarre Run Terms",
+      "description": "Read the terms for using the Codes Bizarre Run code reference and its contact form.",
+      "index": false,
+      "canonical": "/https://site.example/terms/",
+      "navLabel": "Codes Bizarre Run Terms",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/terms/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "b6fcb020a9132ceb65888e25d36381b6071edfe83145f9e34d637758c27398ef",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:b3359dc30245fd87ef4abe016ad21c95055ae77cc80b61255e728721bd7e6155",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-01"
+    }
+  ],
   "nav": [
-  {
-    "label": "Code status",
-    "href": "/"
-  }
-],
+    {
+      "label": "Code status",
+      "href": "/"
+    }
+  ],
   "navGroups": [],
   "navMore": [],
   "design": {
-  "background": "#e8f4f6",
-  "surface": "#ffffff",
-  "text": "#10282b",
-  "accent": "#006057",
-  "font": "Manrope, sans-serif"
-},
-  "visual": {
-  "layoutArchetype": "",
-  "navigationModel": "",
-  "heroComposition": "",
-  "radiusFamily": "",
-  "buttonGeometry": "",
-  "surfaceTreatment": "",
-  "backgroundTexture": "",
-  "dataDisplay": "",
-  "iconLanguage": "",
-  "sectionSequence": [
-    "codes",
-    "sources",
-    "redeem",
-    "when-a-code-fails",
-    "about-this-reference",
-    "sources-and-follow-up",
-    "return-to-codes"
-  ],
-  "density": "compact",
-  "motion": "subtle",
-  "motionMotifs": [
-    ""
-  ],
-  "typeScale": 1.6,
-  "headingWeight": 700,
-  "headingCase": "none",
-  "contentMeasure": 72,
-  "maxWidth": 1200,
-  "colors": {
     "background": "#e8f4f6",
     "surface": "#ffffff",
     "text": "#10282b",
     "accent": "#006057",
-    "secondary": "#073c3b",
-    "gradient": {
-      "angle": 150,
-      "from": "#cce2e3",
-      "to": "#a2c8c6"
+    "font": "Manrope, sans-serif"
+  },
+  "visual": {
+    "layoutArchetype": "",
+    "navigationModel": "",
+    "heroComposition": "",
+    "radiusFamily": "",
+    "buttonGeometry": "",
+    "surfaceTreatment": "",
+    "backgroundTexture": "",
+    "dataDisplay": "",
+    "iconLanguage": "",
+    "sectionSequence": [
+      "codes",
+      "sources",
+      "redeem",
+      "when-a-code-fails",
+      "about-this-reference",
+      "sources-and-follow-up",
+      "return-to-codes"
+    ],
+    "density": "compact",
+    "motion": "subtle",
+    "motionMotifs": [
+      ""
+    ],
+    "typeScale": 1.6,
+    "headingWeight": 700,
+    "headingCase": "none",
+    "contentMeasure": 72,
+    "maxWidth": 1200,
+    "colors": {
+      "background": "#e8f4f6",
+      "surface": "#ffffff",
+      "text": "#10282b",
+      "accent": "#006057",
+      "secondary": "#073c3b",
+      "gradient": {
+        "angle": 150,
+        "from": "#cce2e3",
+        "to": "#a2c8c6"
+      },
+      "font": "Manrope, sans-serif",
+      "headingFont": "Sora, sans-serif"
     },
-    "font": "Manrope, sans-serif",
-    "headingFont": "Sora, sans-serif"
-  },
-  "variantDefaults": {
-    "tool": ""
-  },
-  "aestheticDirection": "",
-  "customDialect": {
-    "space": {
-      "related": 0.9,
-      "group": 1,
-      "section": 1.1
+    "variantDefaults": {
+      "tool": ""
     },
-    "headingTracking": "-0.03em",
-    "displayFloorBoost": 1.05,
-    "textureOpacity": 0,
-    "motion": {
-      "duration": 0.8,
-      "distance": 0.4,
-      "ease": "ease-out"
-    }
-  },
-  "firstScreenBrief": "",
-  "brandVoice": {
-    "headline": "A Bizarre Run Code Status",
-    "lede": "Check the listed A Bizarre Run codes, compare reported rewards, and see which entries are disputed before opening the game."
-  },
-  "signatureObject": "",
-  "subjectInventory": []
-},
-  "composition": {
-  "root": {
-    "type": "shell",
-    "children": [
-      {
-        "type": "nav"
+    "aestheticDirection": "",
+    "customDialect": {
+      "space": {
+        "related": 0.9,
+        "group": 1,
+        "section": 1.1
       },
-      {
-        "type": "hero",
-        "variant": "短开场与同页锚点"
-      },
-      {
-        "type": "tool",
-        "variant": "默认真实数据，同行呈现状态和来源",
-        "source": "codes",
-        "mobilePresentation": "cards",
-        "capability": "code-lookup"
-      },
-      {
-        "type": "prose",
-        "source": "sources"
-      },
-      {
-        "type": "steps",
-        "source": "redeem"
-      },
-      {
-        "type": "prose",
-        "source": "when-a-code-fails"
-      },
-      {
-        "type": "prose",
-        "source": "about-this-reference"
-      },
-      {
-        "type": "prose",
-        "source": "sources-and-follow-up"
-      },
-      {
-        "type": "actions",
-        "source": "return-to-codes"
-      },
-      {
-        "type": "faq"
-      },
-      {
-        "type": "footer"
+      "headingTracking": "-0.03em",
+      "displayFloorBoost": 1.05,
+      "textureOpacity": 0,
+      "motion": {
+        "duration": 0.8,
+        "distance": 0.4,
+        "ease": "ease-out"
       }
-    ]
-  }
-},
-  "routeCompositions": {
-  "/contact/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero"
-        },
-        {
-          "type": "actions",
-          "variant": "挂载真实原生站点联系表单 data-shipsite-contact，不以工具能力冒充送信"
-        },
-        {
-          "type": "prose",
-          "source": "messages"
-        },
-        {
-          "type": "prose",
-          "source": "limits"
-        },
-        {
-          "type": "media",
-          "source": "limits"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "A Bizarre Run Code Status",
+      "lede": "Check the listed A Bizarre Run codes, compare reported rewards, and see which entries are disputed before opening the game."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
   },
-  "/privacy/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero"
-        },
-        {
-          "type": "stack",
-          "children": [
-            {
-              "type": "prose",
-              "source": "information"
-            },
-            {
-              "type": "prose",
-              "source": "requests"
-            },
-            {
-              "type": "prose",
-              "source": "external-links"
-            }
-          ]
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/terms/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero"
-        },
-        {
-          "type": "stack",
-          "children": [
-            {
-              "type": "prose",
-              "source": "reference"
-            },
-            {
-              "type": "prose",
-              "source": "conduct"
-            }
-          ]
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/": {
+  "composition": {
     "root": {
       "type": "shell",
       "children": [
@@ -407,650 +261,808 @@
         }
       ]
     }
-  }
-},
+  },
+  "routeCompositions": {
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "actions",
+            "variant": "挂载真实原生站点联系表单 data-shipsite-contact，不以工具能力冒充送信"
+          },
+          {
+            "type": "prose",
+            "source": "messages"
+          },
+          {
+            "type": "prose",
+            "source": "limits"
+          },
+          {
+            "type": "media",
+            "source": "limits"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/privacy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "stack",
+            "children": [
+              {
+                "type": "prose",
+                "source": "information"
+              },
+              {
+                "type": "prose",
+                "source": "requests"
+              },
+              {
+                "type": "prose",
+                "source": "external-links"
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/terms/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "stack",
+            "children": [
+              {
+                "type": "prose",
+                "source": "reference"
+              },
+              {
+                "type": "prose",
+                "source": "conduct"
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "短开场与同页锚点"
+          },
+          {
+            "type": "tool",
+            "variant": "默认真实数据，同行呈现状态和来源",
+            "source": "codes",
+            "mobilePresentation": "cards",
+            "capability": "code-lookup"
+          },
+          {
+            "type": "prose",
+            "source": "sources"
+          },
+          {
+            "type": "steps",
+            "source": "redeem"
+          },
+          {
+            "type": "prose",
+            "source": "when-a-code-fails"
+          },
+          {
+            "type": "prose",
+            "source": "about-this-reference"
+          },
+          {
+            "type": "prose",
+            "source": "sources-and-follow-up"
+          },
+          {
+            "type": "actions",
+            "source": "return-to-codes"
+          },
+          {
+            "type": "faq"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    }
+  },
   "capabilities": [
-  {
-    "id": "code-lookup",
-    "title": "Find a code",
-    "summary": "Search the published code and reported reward rows without changing their status.",
-    "operation": "dataset-query",
-    "params": {
-      "source": "codes",
-      "pageSize": 25,
-      "searchColumns": [
-        "0",
-        "1"
+    {
+      "id": "code-lookup",
+      "title": "Find a code",
+      "summary": "Search the published code and reported reward rows without changing their status.",
+      "operation": "dataset-query",
+      "params": {
+        "source": "codes",
+        "pageSize": 25,
+        "searchColumns": [
+          "0",
+          "1"
+        ]
+      },
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "Search and copy run in your browser. The search text and code are not sent in analytics.",
+      "inputs": [
+        {
+          "id": "query",
+          "kind": "text",
+          "label": "Find a code"
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "table",
+          "label": "Code status and evidence"
+        }
+      ],
+      "states": {
+        "idle": "All listed codes",
+        "working": "Loading code listings…",
+        "success": "Matching code listings",
+        "error": "The code list could not be loaded. Try again.",
+        "empty": "No matching codes. Check the spelling or clear your search."
+      },
+      "validation": [],
+      "limits": {},
+      "telemetry": [
+        "task-start",
+        "task-complete",
+        "export",
+        "source-open"
       ]
-    },
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "Search and copy run in your browser. The search text and code are not sent in analytics.",
-    "inputs": [
-      {
-        "id": "query",
-        "kind": "text",
-        "label": "Find a code"
-      }
-    ],
-    "outputs": [
-      {
-        "kind": "table",
-        "label": "Code status and evidence"
-      }
-    ],
-    "states": {
-      "idle": "All listed codes",
-      "working": "Loading code listings…",
-      "success": "Matching code listings",
-      "error": "The code list could not be loaded. Try again.",
-      "empty": "No matching codes. Check the spelling or clear your search."
-    },
-    "validation": [],
-    "limits": {},
-    "telemetry": [
-      "task-start",
-      "task-complete",
-      "export",
-      "source-open"
-    ]
-  }
-],
+    }
+  ],
   "toolSpecs": [],
-  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":["dataset-query"],"requiresAuth":false,"requiresBilling":false},
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [
+      "dataset-query"
+    ],
+    "requiresAuth": false,
+    "requiresBilling": false
+  },
   "publicSalesAllowed": false,
-  "freeFirstLaunch": null,
-  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
   "demandSelectionHash": "46f0abcc97a081c8ff65b00aeb9477a3e52a09abc39e91de1da043cbe771be0a",
   "assetPlan": [
-  {
-    "path": "/images/qolupd-row-marker.png",
-    "subject": "One route splitting in two",
-    "purpose": "",
-    "alt": "A line splitting into two branches.",
-    "source": "https://images.pexels.com/photos/20061882/pexels-photo-20061882.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/dirt-road-in-winter-20061882/",
-    "license": "pexels-license",
-    "attribution": "Peter Holmboe via Pexels",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "QOLUPD",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": ""
-  },
-  {
-    "path": "/images/gallery/mobile-gaming-hands.png",
-    "subject": "Hands playing a game on a phone",
-    "purpose": "",
-    "alt": "Hands holding a phone while playing a mobile game.",
-    "source": "https://images.pexels.com/photos/228963/pexels-photo-228963.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/person-playing-candy-crush-on-nokia-smartphone-228963/",
-    "license": "pexels-license",
-    "attribution": "Beata Dudová via Pexels",
-    "kind": "decorative",
-    "role": "gallery-media",
-    "route": "/",
-    "sectionId": null,
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": ""
-  },
-  {
-    "path": "/images/gallery/gamepad-phone-desk.png",
-    "subject": "A player using a controller with a phone nearby",
-    "purpose": "",
-    "alt": "A player holds a controller with a phone nearby.",
-    "source": "https://images.pexels.com/photos/2883028/pexels-photo-2883028.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/close-up-shot-of-a-person-playing-videogame-on-cellphone-2883028/",
-    "license": "pexels-license",
-    "attribution": "Nino Souza via Pexels",
-    "kind": "decorative",
-    "role": "gallery-media",
-    "route": "/",
-    "sectionId": null,
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": ""
-  },
-  {
-    "path": "/images/gallery/laptop-gaming-hands.png",
-    "subject": "Hands actively playing on a laptop",
-    "purpose": "",
-    "alt": "A player uses a laptop keyboard during a game.",
-    "source": "https://images.pexels.com/photos/3951449/pexels-photo-3951449.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/person-holding-black-game-controller-3951449/",
-    "license": "pexels-license",
-    "attribution": "Castorly Stock via Pexels",
-    "kind": "decorative",
-    "role": "gallery-media",
-    "route": "/",
-    "sectionId": null,
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": ""
-  },
-  {
-    "path": "/images/gallery/mobile-gaming-friends.png",
-    "subject": "Friends playing games on phones together",
-    "purpose": "",
-    "alt": "Friends play games on their phones together.",
-    "source": "https://images.pexels.com/photos/9071726/pexels-photo-9071726.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/men-playing-games-on-the-cellphones-9071726/",
-    "license": "pexels-license",
-    "attribution": "Yan Krukau via Pexels",
-    "kind": "decorative",
-    "role": "gallery-media",
-    "route": "/",
-    "sectionId": null,
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": ""
-  },
-  {
-    "path": "/images/gallery/phone-gaming-commute.png",
-    "subject": "A passenger playing a mobile game while seated",
-    "purpose": "",
-    "alt": "A seated passenger plays a game on a phone.",
-    "source": "https://images.pexels.com/photos/3689276/pexels-photo-3689276.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/people-using-cellular-phone-3689276/",
-    "license": "pexels-license",
-    "attribution": "Levent Simsek via Pexels",
-    "kind": "decorative",
-    "role": "gallery-media",
-    "route": "/",
-    "sectionId": null,
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": ""
-  },
-  {
-    "path": "/images/gallery/desktop-second-screen.png",
-    "subject": "A desktop player checking a phone beside the monitor",
-    "purpose": "",
-    "alt": "A desktop player looks at a phone beside a monitor.",
-    "source": "https://images.pexels.com/photos/5861324/pexels-photo-5861324.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/composed-black-devices-on-table-5861324/",
-    "license": "pexels-license",
-    "attribution": "Athena Sandrini via Pexels",
-    "kind": "decorative",
-    "role": "gallery-media",
-    "route": "/",
-    "sectionId": null,
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": ""
-  },
-  {
-    "path": "/images/site-atmosphere.png",
-    "subject": "atmospheric scene matching the committed aesthetic register",
-    "purpose": "",
-    "alt": "atmospheric background scene",
-    "source": "https://images.pexels.com/photos/7943507/pexels-photo-7943507.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/kid-in-a-green-shirt-playing-a-matching-game-7943507/",
-    "license": "pexels-license",
-    "attribution": "Nicola Barts via Pexels",
-    "kind": "decorative",
-    "role": "atmospheric-background",
-    "route": null,
-    "sectionId": null,
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/home-hero.png",
-    "subject": "hero figure depicting the product's core outcome",
-    "purpose": "",
-    "alt": "illustration of the product's core outcome",
-    "source": "https://images.pexels.com/photos/20209013/pexels-photo-20209013.png?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/photo-of-a-sculpture-20209013/",
-    "license": "pexels-license",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "hero-subject",
-    "route": "/",
-    "sectionId": null,
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/update3-2026-11-30.svg",
-    "subject": "UPDATE3",
-    "purpose": "",
-    "alt": "UPDATE3",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "update3-2026-11-30",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/eyequestfix-2026-11-30.svg",
-    "subject": "EYEQUESTFIX",
-    "purpose": "",
-    "alt": "EYEQUESTFIX",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "eyequestfix-2026-11-30",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/100kinterested-2026-11-30.svg",
-    "subject": "100KINTERESTED",
-    "purpose": "",
-    "alt": "100KINTERESTED",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "100kinterested-2026-11-30",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/350klikes-2026-11-30.svg",
-    "subject": "350KLIKES",
-    "purpose": "",
-    "alt": "350KLIKES",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "350klikes-2026-11-30",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/qolupd-2026-11-30.svg",
-    "subject": "QOLUPD",
-    "purpose": "",
-    "alt": "QOLUPD",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "qolupd-2026-11-30",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/10mindelay-2026-11-30.svg",
-    "subject": "10MINDELAY",
-    "purpose": "",
-    "alt": "10MINDELAY",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "10mindelay-2026-11-30",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/stage3fix-2026-11-30.svg",
-    "subject": "STAGE3FIX",
-    "purpose": "",
-    "alt": "STAGE3FIX",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "stage3fix-2026-11-30",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/200klikes-2026-11-30.svg",
-    "subject": "200KLIKES",
-    "purpose": "",
-    "alt": "200KLIKES",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "200klikes-2026-11-30",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/scarymonsters-2026-11-30.svg",
-    "subject": "SCARYMONSTERS",
-    "purpose": "",
-    "alt": "SCARYMONSTERS",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "scarymonsters-2026-11-30",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/wired-2026-11-30.svg",
-    "subject": "WIRED",
-    "purpose": "",
-    "alt": "WIRED",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "wired-2026-11-30",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/shutdown-sorry-codes-2026-11-30.svg",
-    "subject": "SHUTDOWN SORRY CODES",
-    "purpose": "",
-    "alt": "SHUTDOWN SORRY CODES",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "shutdown-sorry-codes-2026-11-30",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/250klikes-2026-11-30.svg",
-    "subject": "250KLIKES",
-    "purpose": "",
-    "alt": "250KLIKES",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "250klikes-2026-11-30",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/300klikes-2026-11-30.svg",
-    "subject": "300KLIKES",
-    "purpose": "",
-    "alt": "300KLIKES",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "300klikes-2026-11-30",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/release-2026-11-30.svg",
-    "subject": "RELEASE",
-    "purpose": "",
-    "alt": "RELEASE",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "release-2026-11-30",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/d4c-2026-11-30.svg",
-    "subject": "D4C",
-    "purpose": "",
-    "alt": "D4C",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "d4c-2026-11-30",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/150klikes-2026-11-30.svg",
-    "subject": "150KLIKES",
-    "purpose": "",
-    "alt": "150KLIKES",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "150klikes-2026-11-30",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/supplypackage-2026-11-30.svg",
-    "subject": "SUPPLYPACKAGE",
-    "purpose": "",
-    "alt": "SUPPLYPACKAGE",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "supplypackage-2026-11-30",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/50klikes-2026-11-30.svg",
-    "subject": "50KLIKES",
-    "purpose": "",
-    "alt": "50KLIKES",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "50klikes-2026-11-30",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/fixedantiteam-2026-11-30.svg",
-    "subject": "FIXEDANTITEAM",
-    "purpose": "",
-    "alt": "FIXEDANTITEAM",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "fixedantiteam-2026-11-30",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/consolefix-2026-11-30.svg",
-    "subject": "CONSOLEFIX",
-    "purpose": "",
-    "alt": "CONSOLEFIX",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "consolefix-2026-11-30",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/100klikes-2026-11-30.svg",
-    "subject": "100KLIKES",
-    "purpose": "",
-    "alt": "100KLIKES",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "100klikes-2026-11-30",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  }
-],
+    {
+      "path": "/images/qolupd-row-marker.png",
+      "subject": "One route splitting in two",
+      "purpose": "",
+      "alt": "A line splitting into two branches.",
+      "source": "https://images.pexels.com/photos/20061882/pexels-photo-20061882.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/dirt-road-in-winter-20061882/",
+      "license": "pexels-license",
+      "attribution": "Peter Holmboe via Pexels",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "QOLUPD",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": ""
+    },
+    {
+      "path": "/images/gallery/mobile-gaming-hands.png",
+      "subject": "Hands playing a game on a phone",
+      "purpose": "",
+      "alt": "Hands holding a phone while playing a mobile game.",
+      "source": "https://images.pexels.com/photos/228963/pexels-photo-228963.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/person-playing-candy-crush-on-nokia-smartphone-228963/",
+      "license": "pexels-license",
+      "attribution": "Beata Dudová via Pexels",
+      "kind": "decorative",
+      "role": "gallery-media",
+      "route": "/",
+      "sectionId": null,
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": ""
+    },
+    {
+      "path": "/images/gallery/gamepad-phone-desk.png",
+      "subject": "A player using a controller with a phone nearby",
+      "purpose": "",
+      "alt": "A player holds a controller with a phone nearby.",
+      "source": "https://images.pexels.com/photos/2883028/pexels-photo-2883028.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/close-up-shot-of-a-person-playing-videogame-on-cellphone-2883028/",
+      "license": "pexels-license",
+      "attribution": "Nino Souza via Pexels",
+      "kind": "decorative",
+      "role": "gallery-media",
+      "route": "/",
+      "sectionId": null,
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": ""
+    },
+    {
+      "path": "/images/gallery/laptop-gaming-hands.png",
+      "subject": "Hands actively playing on a laptop",
+      "purpose": "",
+      "alt": "A player uses a laptop keyboard during a game.",
+      "source": "https://images.pexels.com/photos/3951449/pexels-photo-3951449.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/person-holding-black-game-controller-3951449/",
+      "license": "pexels-license",
+      "attribution": "Castorly Stock via Pexels",
+      "kind": "decorative",
+      "role": "gallery-media",
+      "route": "/",
+      "sectionId": null,
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": ""
+    },
+    {
+      "path": "/images/gallery/mobile-gaming-friends.png",
+      "subject": "Friends playing games on phones together",
+      "purpose": "",
+      "alt": "Friends play games on their phones together.",
+      "source": "https://images.pexels.com/photos/9071726/pexels-photo-9071726.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/men-playing-games-on-the-cellphones-9071726/",
+      "license": "pexels-license",
+      "attribution": "Yan Krukau via Pexels",
+      "kind": "decorative",
+      "role": "gallery-media",
+      "route": "/",
+      "sectionId": null,
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": ""
+    },
+    {
+      "path": "/images/gallery/phone-gaming-commute.png",
+      "subject": "A passenger playing a mobile game while seated",
+      "purpose": "",
+      "alt": "A seated passenger plays a game on a phone.",
+      "source": "https://images.pexels.com/photos/3689276/pexels-photo-3689276.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/people-using-cellular-phone-3689276/",
+      "license": "pexels-license",
+      "attribution": "Levent Simsek via Pexels",
+      "kind": "decorative",
+      "role": "gallery-media",
+      "route": "/",
+      "sectionId": null,
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": ""
+    },
+    {
+      "path": "/images/gallery/desktop-second-screen.png",
+      "subject": "A desktop player checking a phone beside the monitor",
+      "purpose": "",
+      "alt": "A desktop player looks at a phone beside a monitor.",
+      "source": "https://images.pexels.com/photos/5861324/pexels-photo-5861324.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/composed-black-devices-on-table-5861324/",
+      "license": "pexels-license",
+      "attribution": "Athena Sandrini via Pexels",
+      "kind": "decorative",
+      "role": "gallery-media",
+      "route": "/",
+      "sectionId": null,
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": ""
+    },
+    {
+      "path": "/images/site-atmosphere.png",
+      "subject": "atmospheric scene matching the committed aesthetic register",
+      "purpose": "",
+      "alt": "atmospheric background scene",
+      "source": "https://images.pexels.com/photos/7943507/pexels-photo-7943507.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/kid-in-a-green-shirt-playing-a-matching-game-7943507/",
+      "license": "pexels-license",
+      "attribution": "Nicola Barts via Pexels",
+      "kind": "decorative",
+      "role": "atmospheric-background",
+      "route": null,
+      "sectionId": null,
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/home-hero.png",
+      "subject": "hero figure depicting the product's core outcome",
+      "purpose": "",
+      "alt": "illustration of the product's core outcome",
+      "source": "https://images.pexels.com/photos/20209013/pexels-photo-20209013.png?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/photo-of-a-sculpture-20209013/",
+      "license": "pexels-license",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "hero-subject",
+      "route": "/",
+      "sectionId": null,
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/update3-2026-11-30.svg",
+      "subject": "UPDATE3",
+      "purpose": "",
+      "alt": "UPDATE3",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "update3-2026-11-30",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/eyequestfix-2026-11-30.svg",
+      "subject": "EYEQUESTFIX",
+      "purpose": "",
+      "alt": "EYEQUESTFIX",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "eyequestfix-2026-11-30",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/100kinterested-2026-11-30.svg",
+      "subject": "100KINTERESTED",
+      "purpose": "",
+      "alt": "100KINTERESTED",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "100kinterested-2026-11-30",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/350klikes-2026-11-30.svg",
+      "subject": "350KLIKES",
+      "purpose": "",
+      "alt": "350KLIKES",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "350klikes-2026-11-30",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/qolupd-2026-11-30.svg",
+      "subject": "QOLUPD",
+      "purpose": "",
+      "alt": "QOLUPD",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "qolupd-2026-11-30",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/10mindelay-2026-11-30.svg",
+      "subject": "10MINDELAY",
+      "purpose": "",
+      "alt": "10MINDELAY",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "10mindelay-2026-11-30",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/stage3fix-2026-11-30.svg",
+      "subject": "STAGE3FIX",
+      "purpose": "",
+      "alt": "STAGE3FIX",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "stage3fix-2026-11-30",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/200klikes-2026-11-30.svg",
+      "subject": "200KLIKES",
+      "purpose": "",
+      "alt": "200KLIKES",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "200klikes-2026-11-30",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/scarymonsters-2026-11-30.svg",
+      "subject": "SCARYMONSTERS",
+      "purpose": "",
+      "alt": "SCARYMONSTERS",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "scarymonsters-2026-11-30",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/wired-2026-11-30.svg",
+      "subject": "WIRED",
+      "purpose": "",
+      "alt": "WIRED",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "wired-2026-11-30",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/shutdown-sorry-codes-2026-11-30.svg",
+      "subject": "SHUTDOWN SORRY CODES",
+      "purpose": "",
+      "alt": "SHUTDOWN SORRY CODES",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "shutdown-sorry-codes-2026-11-30",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/250klikes-2026-11-30.svg",
+      "subject": "250KLIKES",
+      "purpose": "",
+      "alt": "250KLIKES",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "250klikes-2026-11-30",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/300klikes-2026-11-30.svg",
+      "subject": "300KLIKES",
+      "purpose": "",
+      "alt": "300KLIKES",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "300klikes-2026-11-30",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/release-2026-11-30.svg",
+      "subject": "RELEASE",
+      "purpose": "",
+      "alt": "RELEASE",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "release-2026-11-30",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/d4c-2026-11-30.svg",
+      "subject": "D4C",
+      "purpose": "",
+      "alt": "D4C",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "d4c-2026-11-30",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/150klikes-2026-11-30.svg",
+      "subject": "150KLIKES",
+      "purpose": "",
+      "alt": "150KLIKES",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "150klikes-2026-11-30",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/supplypackage-2026-11-30.svg",
+      "subject": "SUPPLYPACKAGE",
+      "purpose": "",
+      "alt": "SUPPLYPACKAGE",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "supplypackage-2026-11-30",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/50klikes-2026-11-30.svg",
+      "subject": "50KLIKES",
+      "purpose": "",
+      "alt": "50KLIKES",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "50klikes-2026-11-30",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/fixedantiteam-2026-11-30.svg",
+      "subject": "FIXEDANTITEAM",
+      "purpose": "",
+      "alt": "FIXEDANTITEAM",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "fixedantiteam-2026-11-30",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/consolefix-2026-11-30.svg",
+      "subject": "CONSOLEFIX",
+      "purpose": "",
+      "alt": "CONSOLEFIX",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "consolefix-2026-11-30",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/100klikes-2026-11-30.svg",
+      "subject": "100KLIKES",
+      "purpose": "",
+      "alt": "100KLIKES",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "100klikes-2026-11-30",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
   "recipeCss": ":root{--background:#e8f4f6;--surface:#fff;--text:#10282b;--accent:#006057;--accent-ink:#fff;--secondary:#073c3b;--edge:#527276;--focus:#995018;--display:Sora,sans-serif;--body:Manrope,sans-serif;--space-related:12px;--space-group:32px;--space-section:64px;--r:8px}*{box-sizing:border-box}body{margin:0;background:var(--background);color:var(--text);font:16px/1.6 var(--body)}.wrap{max-width:1200px;margin-inline:auto;padding-inline:clamp(16px,4vw,32px)}.reading{max-width:72ch;margin-inline:auto}h1,h2,h3,.lead{text-wrap:balance}p,li,figcaption{text-wrap:pretty}h1,h2,h3{font-family:var(--display);line-height:1.13}h1{font-size:clamp(42px,5vw,64px);letter-spacing:-.03em}h2{font-size:30px}h3{font-size:20px}small,figcaption,caption{font-size:14px}a{color:inherit;text-underline-offset:.2em}a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--focus);outline-offset:3px}button,input,textarea{font:inherit;min-height:44px;border:2px solid var(--edge);border-radius:var(--r);padding:8px 12px;color:var(--text);background:var(--surface);max-width:100%}button{cursor:pointer;transition:background-color 120ms ease}button:hover{background:#d1e8e9}button:active{background:#b4d7da}.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}.primary:hover{background:#004b44}.primary:active{background:#00372f}button:disabled,button[aria-disabled=true]{background:#c9dcdd;color:#486468;cursor:not-allowed}input:hover,textarea:hover{border-color:var(--secondary)}.opening{background:var(--secondary);color:#fff}.lookup{background:var(--surface);border-radius:12px;padding:clamp(12px,3vw,32px)}table{width:100%;border-collapse:collapse;text-align:left}th,td{padding:12px;border-bottom:1px solid #bdced0;vertical-align:top}caption{text-align:left;padding-block:12px}code{overflow-wrap:anywhere}time{font-variant-numeric:tabular-nums}@media(max-width:720px){.record{display:grid;grid-template-columns:minmax(0,1fr);gap:8px}.record>*{min-width:0;overflow-wrap:anywhere}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}",
   "qualityContractVersion": "site-factory-v2.1@2.1.0",
   "runtimeCapabilityTruth": {
-  "executableCapabilityIds": [
-    "code-lookup"
+    "executableCapabilityIds": [
+      "code-lookup"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=Sora:wght@400;700&display=swap"
   ],
-  "authE2E": false,
-  "billingE2E": false,
-  "backendMode": "WORKER_REQUIRED"
-},
-  "fontLinks": ["https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Sora:wght@400;700&display=swap"],
   "ogImage": null,
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
-  {
-    "title": "Reference",
-    "links": [
-      {
-        "label": "Code status",
-        "href": "/"
-      }
-    ]
-  },
-  {
-    "title": "Site information",
-    "links": [
-      {
-        "label": "Contact Codes Bizarre Run",
-        "href": "/contact/"
-      },
-      {
-        "label": "Privacy at Codes Bizarre Run",
-        "href": "/privacy/"
-      },
-      {
-        "label": "Terms of use",
-        "href": "/terms/"
-      }
-    ]
-  }
-],
+    {
+      "title": "Reference",
+      "links": [
+        {
+          "label": "Code status",
+          "href": "/"
+        }
+      ]
+    },
+    {
+      "title": "Site information",
+      "links": [
+        {
+          "label": "Contact Codes Bizarre Run",
+          "href": "/contact/"
+        },
+        {
+          "label": "Privacy at Codes Bizarre Run",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms of use",
+          "href": "/terms/"
+        }
+      ]
+    }
+  ],
   "footerNote": "An unofficial reference. Not affiliated with Roblox or the developers of A Bizarre Run."
 }

@@ -1,4 +1,5 @@
 import { contact, purgeContact } from "./backend/contact.mjs";
+import { events, purgeEvents } from "./backend/events.mjs";
 
 // CSP script-src (CSP_SCRIPT_SRC wrangler var):
 //   unset / anything else -> no script-src of either kind (the default). The
@@ -120,7 +121,9 @@ export default {
     const response = path.startsWith("/api/")
       ? /^(?:\/api\/_site\/contact)\/?$/.test(path)
         ? await contact(request, env)
-        : Response.json({ error: "not_found" }, { status: 404, headers: { "Cache-Control": "no-store" } })
+        : /^\/api\/_site\/events\/?$/.test(path)
+          ? await events(request, env)
+          : Response.json({ error: "not_found" }, { status: 404, headers: { "Cache-Control": "no-store" } })
       : await env.ASSETS.fetch(request);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);
@@ -162,5 +165,6 @@ export default {
   },
   scheduled(event, env, ctx) {
     ctx.waitUntil(purgeContact(env, event.scheduledTime));
+    ctx.waitUntil(purgeEvents(env, event.scheduledTime));
   },
 };

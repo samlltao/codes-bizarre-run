@@ -1,5 +1,6 @@
 'use client';
 
+import { reportSiteEvent } from '../../lib/site-events';
 import { useRef, useState, type FormEvent } from 'react';
 import { capabilityById, capabilityRunners } from '@/lib/capabilities';
 import type { PageTable } from '@/lib/content';
@@ -29,6 +30,7 @@ export function CodeLookup({ table, title, headingId, description, ui }: { table
       input.current?.focus();
       return;
     }
+    reportSiteEvent('task_start', { task_type: 'code_lookup' });
     setSearchFailed(false);
     setPage(0);
     setCopied(null);
@@ -40,6 +42,7 @@ export function CodeLookup({ table, title, headingId, description, ui }: { table
       });
       if (response.status !== 'success' && response.status !== 'empty') throw new Error('Lookup failed');
       setMatches(new Set(response.table?.rows.map((row) => row.cells[0].toLowerCase())));
+      reportSiteEvent('task_complete', { task_type: 'code_lookup', result_status: response.table?.rows.length ? 'success' : 'empty' });
     } catch {
       setSearchFailed(true);
       setMatches(null);
@@ -50,6 +53,7 @@ export function CodeLookup({ table, title, headingId, description, ui }: { table
     setCopyStatus('');
     try {
       await navigator.clipboard.writeText(code);
+      reportSiteEvent('export', { task_type: 'code_lookup', action_type: 'copy' });
       setCopied(index);
       setCopyStatus(`${code} ${ui.lookupCopied.toLowerCase()}`);
     } catch {
@@ -97,8 +101,8 @@ export function CodeLookup({ table, title, headingId, description, ui }: { table
                   <td key={column} data-column={table.columns[column]}>
                     <InlineCopy text={cell} />
                     {column === 2 && row.sourceUrl && <div className="record-sources">
-                      <a href={row.sourceUrl}>{ui.lookupSource}</a>
-                      {row.evidenceRefs?.includes('ev_160') && row.evidenceRefs.includes('ev_161') && <a href="https://beebom.com/a-bizarre-run-codes/">{ui.lookupOtherReport}</a>}
+                      <a data-measure-source href={row.sourceUrl}>{ui.lookupSource}</a>
+                      {row.evidenceRefs?.includes('ev_160') && row.evidenceRefs.includes('ev_161') && <a data-measure-source href="https://beebom.com/a-bizarre-run-codes/">{ui.lookupOtherReport}</a>}
                     </div>}
                   </td>
                 ))}

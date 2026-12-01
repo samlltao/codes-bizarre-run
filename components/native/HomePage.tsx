@@ -78,7 +78,7 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
                       </picture>
                       {artwork.credit && (
                         <figcaption>
-                          {artwork.sourceUrl ? <a href={artwork.sourceUrl}>{artwork.credit}</a> : artwork.credit}
+                          {artwork.sourceUrl ? <a data-measure-source href={artwork.sourceUrl}>{artwork.credit}</a> : artwork.credit}
                         </figcaption>
                       )}
                     </figure>
