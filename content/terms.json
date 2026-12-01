@@ -1,0 +1,25 @@
+{
+  "title": "Codes Bizarre Run Terms",
+  "description": "Read the terms for using the Codes Bizarre Run code reference and its contact form.",
+  "h1": "Terms of use",
+  "heroText": "Codes Bizarre Run is an independent site run by its owner. The site is not affiliated with the game’s developers or Roblox.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "reference",
+      "title": "Using code listings",
+      "body": "The [A Bizarre Run code status page](/) is a reference. The game decides which codes it accepts and what rewards it grants."
+    },
+    {
+      "id": "conduct",
+      "title": "Contact form use",
+      "body": "Don’t use the message form to send spam, impersonate someone, or share another player’s private details."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Codes Bizarre Run Terms",
+    "url": "https://site.example/terms/"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Codes Bizarre Run Privacy",
+  "description": "See how Codes Bizarre Run handles contact messages and how to request deletion.",
+  "h1": "Privacy at Codes Bizarre Run",
+  "heroText": "Codes Bizarre Run is an independent site run by its owner. This policy covers messages you send through the site.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "information",
+      "title": "Contact messages",
+      "body": "The site stores what you enter in the contact form so the owner can review it and reply if needed."
+    },
+    {
+      "id": "requests",
+      "title": "Your privacy requests",
+      "body": "Use the [contact form](/contact/) to ask what was kept from your message or request deletion. Include when you sent it and enough detail for the owner to find it."
+    },
+    {
+      "id": "external-links",
+      "title": "Links to other sites",
+      "body": "Game pages and code announcements linked here have their own privacy policies."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Codes Bizarre Run Privacy",
+    "url": "https://site.example/privacy/"
+  }
+}

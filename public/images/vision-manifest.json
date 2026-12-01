@@ -1,0 +1,304 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-01T08:41:49.216Z",
+  "assets": {
+    "/images/a-bizarre-run-game-thumbnail.png": {
+      "path": "/images/a-bizarre-run-game-thumbnail.png",
+      "width": 1880,
+      "height": 1160,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "Hands hold a smartphone displaying a mobile game with a character, landscape, and Arabic interface text.",
+      "subjectTags": [
+        "smartphone",
+        "mobile-game",
+        "hands",
+        "character",
+        "arabic-text",
+        "gaming"
+      ],
+      "composition": "ui-screenshot",
+      "textDensity": "some",
+      "qualityScore": 83,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "reference-only",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-01T08:41:49.216Z",
+      "sourceEtag": "199dcb9f746da6671b6bd6566b73ef8a"
+    },
+    "/images/gallery/desktop-second-screen.png": {
+      "path": "/images/gallery/desktop-second-screen.png",
+      "width": 1880,
+      "height": 1190,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "An overhead view of a wooden desk with a monitor, keyboard, mouse, game controller, and phone.",
+      "subjectTags": [
+        "gaming setup",
+        "desk",
+        "monitor",
+        "keyboard",
+        "controller",
+        "phone"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 88,
+      "suitableRoles": [
+        "gallery-media",
+        "section-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-01T08:41:49.216Z",
+      "sourceEtag": "d8e8fc97270e55746bdaf093d038875c"
+    },
+    "/images/gallery/gamepad-phone-desk.png": {
+      "path": "/images/gallery/gamepad-phone-desk.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "Hands hold a game controller beneath a smartphone showing a racing game, with a monitor in the background.",
+      "subjectTags": [
+        "hands",
+        "game-controller",
+        "smartphone",
+        "racing-game",
+        "gaming"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 88,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-01T08:41:49.216Z",
+      "sourceEtag": "bf9568576f049a60d03153a09ed79b01"
+    },
+    "/images/gallery/laptop-gaming-hands.png": {
+      "path": "/images/gallery/laptop-gaming-hands.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "Hands hold a game controller above a laptop keyboard, with text visible on the laptop screen.",
+      "subjectTags": [
+        "hands",
+        "game-controller",
+        "laptop",
+        "keyboard",
+        "gaming"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 89,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-01T08:41:49.216Z",
+      "sourceEtag": "a3d7a5a4da7366438e2fa41b31fa3d51"
+    },
+    "/images/gallery/mobile-gaming-friends.png": {
+      "path": "/images/gallery/mobile-gaming-friends.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "Two young men sit on a yellow couch, each holding a phone, with colorful game screens behind them.",
+      "subjectTags": [
+        "friends",
+        "mobile gaming",
+        "phones",
+        "couch",
+        "arcade"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 90,
+      "suitableRoles": [
+        "gallery-media",
+        "section-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-01T08:41:49.216Z",
+      "sourceEtag": "0e3a8626618648f1381ab996ea17564a"
+    },
+    "/images/gallery/mobile-gaming-hands.png": {
+      "path": "/images/gallery/mobile-gaming-hands.png",
+      "width": 1733,
+      "height": 1300,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "Hands hold and operate a smartphone displaying a colorful puzzle game.",
+      "subjectTags": [
+        "hands",
+        "smartphone",
+        "mobile-game",
+        "gaming",
+        "puzzle"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 82,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-01T08:41:49.216Z",
+      "sourceEtag": "5ab437eb63958d5118e0a3f5fe143d34"
+    },
+    "/images/gallery/phone-gaming-commute.png": {
+      "path": "/images/gallery/phone-gaming-commute.png",
+      "width": 867,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [],
+      "contentDescription": "A seated passenger holds a phone on public transit, with a red backpack on his lap and another passenger nearby.",
+      "subjectTags": [
+        "passenger",
+        "phone",
+        "commute",
+        "public transit",
+        "backpack"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 82,
+      "suitableRoles": [
+        "gallery-media",
+        "section-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-01T08:41:49.216Z",
+      "sourceEtag": "100e5dd16276cd0cbffccb3bb70f2bb9"
+    },
+    "/images/home-hero.png": {
+      "path": "/images/home-hero.png",
+      "width": 1880,
+      "height": 1058,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "A green 3D geometric figure balanced on a pedestal in a minimalist room with layered angular wall details.",
+      "subjectTags": [
+        "green",
+        "3d",
+        "geometric-figure",
+        "pedestal",
+        "abstract",
+        "minimalist"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 94,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-01T08:41:49.216Z",
+      "sourceEtag": "2130988b70c239dff98b19c55abbc9f7"
+    },
+    "/images/qolupd-row-marker.png": {
+      "path": "/images/qolupd-row-marker.png",
+      "width": 1733,
+      "height": 1300,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "Aerial view of a dirt path dividing into two branches across snow-covered ground.",
+      "subjectTags": [
+        "forked-path",
+        "snow",
+        "aerial-view",
+        "winter",
+        "landscape"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 91,
+      "suitableRoles": [
+        "atmospheric-background",
+        "section-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-01T08:41:49.216Z",
+      "sourceEtag": "8d5b88425b9b71f23c3bd48567d2423c"
+    },
+    "/images/site-atmosphere.png": {
+      "path": "/images/site-atmosphere.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "A girl leans over a table covered with small cards, with a tablet in a pink case nearby.",
+      "subjectTags": [
+        "girl",
+        "cards",
+        "tablet",
+        "tabletop game",
+        "child"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 85,
+      "suitableRoles": [
+        "atmospheric-background",
+        "gallery-media",
+        "section-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-01T08:41:49.216Z",
+      "sourceEtag": "9e2e97f99d83c04ea2873d0ec2228bf1"
+    },
+    "/images/slots/contact-game-preview.png": {
+      "path": "/images/slots/contact-game-preview.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "Abstract graphic of purple spheres and bright pink blocks over blue zigzag lines on a dark background.",
+      "subjectTags": [
+        "abstract",
+        "purple-spheres",
+        "pink-blocks",
+        "blue-lines",
+        "geometric",
+        "dark-background"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 96,
+      "suitableRoles": [
+        "atmospheric-background",
+        "section-media",
+        "decorative-texture"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-01T08:41:49.216Z",
+      "sourceEtag": "c2118123c7cc8098a5053358041bdc78"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-12-01T08:41:49.216Z"
+  }
+}

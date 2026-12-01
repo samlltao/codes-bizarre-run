@@ -1,0 +1,16 @@
+{
+  "name": "Codes Bizarre Run",
+  "short_name": "Codes Bizarre Run",
+  "description": "Check A Bizarre Run codes, rewards, sources, status, redemption steps, and dated updates in one unofficial reference.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#e8f4f6",
+  "theme_color": "#e8f4f6",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "title": "Codes Bizarre Run Contact | Send a Report",
+  "description": "Send a message to Codes Bizarre Run about a code listing, a site issue, or a privacy request.",
+  "h1": "Contact Codes Bizarre Run",
+  "heroText": "Use the form on this page to send a report or request. Codes Bizarre Run is an independent site run by its owner. There’s no set reply time.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "messages",
+      "title": "What to include",
+      "body": "Point to the page or entry you’re writing about. Leave out passwords and other login details.",
+      "items": [
+        {
+          "title": "Code status or spelling",
+          "body": "For spelling errors or expired codes still listed as active, paste the code exactly as shown. If you tried it, include the date and the exact message from the Codes menu."
+        },
+        {
+          "title": "Wrong reward",
+          "body": "For reward conflicts, compare the listed code rewards with what the game gave you. Include any source links that show the difference."
+        },
+        {
+          "title": "Missing code",
+          "body": "Send the original announcement and the exact code if you have them."
+        },
+        {
+          "title": "Broken page",
+          "body": "Tell us what you were trying to do and what happened instead."
+        },
+        {
+          "title": "Privacy request",
+          "body": "Describe what you’d like the owner to check or remove. See the [privacy policy](/privacy/) for how messages are handled."
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "Game support",
+      "body": "This site can’t restore items or help with game accounts or bans. Find the developer on the [official A Bizarre Run game page](https://www.roblox.com/games/108055619068945/A-Bizarre-Run).",
+      "image": {
+        "src": "/images/slots/contact-game-preview.png",
+        "alt": "A Bizarre Run game preview artwork",
+        "credit": "A Bizarre Run By Current. via Roblox",
+        "sourceUrl": "https://www.roblox.com/games/108055619068945/A-Bizarre-Run"
+      }
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "name": "Contact Codes Bizarre Run",
+    "url": "https://site.example/contact/"
+  }
+}

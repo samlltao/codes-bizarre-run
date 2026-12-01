@@ -1,0 +1,540 @@
+{
+  "title": "Codes Bizarre Run: A Bizarre Run Codes",
+  "description": "Check A Bizarre Run codes, listed rewards, source conflicts, redemption steps, and each code’s status before you try it.",
+  "h1": "A Bizarre Run Code Status",
+  "heroText": "Check the listed A Bizarre Run codes, compare reported rewards, and see which entries are disputed before opening the game. Codes Bizarre Run is an unofficial reference; entries are not tested in-game here. Read the [privacy policy](/privacy/), [terms of use](/terms/), or [contact the site owner](/contact/) if you have a correction.",
+  "ctas": [
+    {
+      "label": "View code status",
+      "href": "#codes",
+      "primary": true
+    },
+    {
+      "label": "Read redemption steps",
+      "href": "#redeem",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "codes",
+      "title": "A Bizarre Run codes and rewards",
+      "body": "The table separates entries listed as active from expired entries, while retaining disagreements instead of presenting either report as certain. Every code status reflects dated public reporting, not a successful redemption by this site.",
+      "table": {
+        "caption": "Codes and rewards reported by public guides; checked 2026-11-30",
+        "columns": [
+          "Code",
+          "Reported reward",
+          "Code status and evidence"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "UPDATE3",
+              "See the linked source report",
+              "Unconfirmed"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "update3-2026-11-30",
+            "evidenceRefs": [
+              "ev_161"
+            ],
+            "observedAt": "2026-11-30T15:15:05.789Z",
+            "sourceUrl": "https://beebom.com/a-bizarre-run-codes/"
+          },
+          {
+            "cells": [
+              "EYEQUESTFIX",
+              "See the linked source report",
+              "Unconfirmed"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "eyequestfix-2026-11-30",
+            "evidenceRefs": [
+              "ev_161"
+            ],
+            "observedAt": "2026-11-30T15:15:05.789Z",
+            "sourceUrl": "https://beebom.com/a-bizarre-run-codes/"
+          },
+          {
+            "cells": [
+              "100KINTERESTED",
+              "See the linked source report",
+              "Unconfirmed"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "100kinterested-2026-11-30",
+            "evidenceRefs": [
+              "ev_161"
+            ],
+            "observedAt": "2026-11-30T15:15:05.789Z",
+            "sourceUrl": "https://beebom.com/a-bizarre-run-codes/"
+          },
+          {
+            "cells": [
+              "350KLIKES",
+              "Reward reports conflict",
+              "Unconfirmed"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "350klikes-2026-11-30",
+            "evidenceRefs": [
+              "ev_160",
+              "ev_161"
+            ],
+            "observedAt": "2026-11-30T15:15:00.151Z",
+            "sourceUrl": "https://a-bizarre-run.wiki/codes/"
+          },
+          {
+            "cells": [
+              "QOLUPD",
+              "See the linked source report",
+              "Unconfirmed"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "qolupd-2026-11-30",
+            "evidenceRefs": [
+              "ev_160",
+              "ev_161"
+            ],
+            "observedAt": "2026-11-30T15:15:00.151Z",
+            "sourceUrl": "https://a-bizarre-run.wiki/codes/"
+          },
+          {
+            "cells": [
+              "10MINDELAY",
+              "See the linked source report",
+              "Unconfirmed"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "10mindelay-2026-11-30",
+            "evidenceRefs": [
+              "ev_160",
+              "ev_161"
+            ],
+            "observedAt": "2026-11-30T15:15:00.151Z",
+            "sourceUrl": "https://a-bizarre-run.wiki/codes/"
+          },
+          {
+            "cells": [
+              "STAGE3FIX",
+              "See the linked source report",
+              "Unconfirmed"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "stage3fix-2026-11-30",
+            "evidenceRefs": [
+              "ev_160",
+              "ev_161"
+            ],
+            "observedAt": "2026-11-30T15:15:00.151Z",
+            "sourceUrl": "https://a-bizarre-run.wiki/codes/"
+          },
+          {
+            "cells": [
+              "200KLIKES",
+              "See the linked source report",
+              "Unconfirmed"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "200klikes-2026-11-30",
+            "evidenceRefs": [
+              "ev_160",
+              "ev_161"
+            ],
+            "observedAt": "2026-11-30T15:15:00.151Z",
+            "sourceUrl": "https://a-bizarre-run.wiki/codes/"
+          },
+          {
+            "cells": [
+              "SCARYMONSTERS",
+              "See the linked source report",
+              "Unconfirmed"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "scarymonsters-2026-11-30",
+            "evidenceRefs": [
+              "ev_160",
+              "ev_161"
+            ],
+            "observedAt": "2026-11-30T15:15:00.151Z",
+            "sourceUrl": "https://a-bizarre-run.wiki/codes/"
+          },
+          {
+            "cells": [
+              "WIRED",
+              "See the linked source report",
+              "Unconfirmed"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "wired-2026-11-30",
+            "evidenceRefs": [
+              "ev_160",
+              "ev_161"
+            ],
+            "observedAt": "2026-11-30T15:15:00.151Z",
+            "sourceUrl": "https://a-bizarre-run.wiki/codes/"
+          },
+          {
+            "cells": [
+              "SHUTDOWN SORRY CODES",
+              "See the linked source report",
+              "Unconfirmed"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "shutdown-sorry-codes-2026-11-30",
+            "evidenceRefs": [
+              "ev_160",
+              "ev_161"
+            ],
+            "observedAt": "2026-11-30T15:15:00.151Z",
+            "sourceUrl": "https://a-bizarre-run.wiki/codes/"
+          },
+          {
+            "cells": [
+              "250KLIKES",
+              "See the linked source report",
+              "Unconfirmed"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "250klikes-2026-11-30",
+            "evidenceRefs": [
+              "ev_160",
+              "ev_161"
+            ],
+            "observedAt": "2026-11-30T15:15:00.151Z",
+            "sourceUrl": "https://a-bizarre-run.wiki/codes/"
+          },
+          {
+            "cells": [
+              "300KLIKES",
+              "See the linked source report",
+              "Unconfirmed"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "300klikes-2026-11-30",
+            "evidenceRefs": [
+              "ev_160",
+              "ev_161"
+            ],
+            "observedAt": "2026-11-30T15:15:00.151Z",
+            "sourceUrl": "https://a-bizarre-run.wiki/codes/"
+          },
+          {
+            "cells": [
+              "RELEASE",
+              "See the linked source report",
+              "Unconfirmed"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "release-2026-11-30",
+            "evidenceRefs": [
+              "ev_160",
+              "ev_161"
+            ],
+            "observedAt": "2026-11-30T15:15:00.151Z",
+            "sourceUrl": "https://a-bizarre-run.wiki/codes/"
+          },
+          {
+            "cells": [
+              "D4C",
+              "See the linked source report",
+              "Unconfirmed"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "d4c-2026-11-30",
+            "evidenceRefs": [
+              "ev_160",
+              "ev_161"
+            ],
+            "observedAt": "2026-11-30T15:15:00.151Z",
+            "sourceUrl": "https://a-bizarre-run.wiki/codes/"
+          },
+          {
+            "cells": [
+              "150KLIKES",
+              "See the linked source report",
+              "Unconfirmed"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "150klikes-2026-11-30",
+            "evidenceRefs": [
+              "ev_160",
+              "ev_161"
+            ],
+            "observedAt": "2026-11-30T15:15:00.151Z",
+            "sourceUrl": "https://a-bizarre-run.wiki/codes/"
+          },
+          {
+            "cells": [
+              "SUPPLYPACKAGE",
+              "See the linked source report",
+              "Unconfirmed"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "supplypackage-2026-11-30",
+            "evidenceRefs": [
+              "ev_160",
+              "ev_161"
+            ],
+            "observedAt": "2026-11-30T15:15:00.151Z",
+            "sourceUrl": "https://a-bizarre-run.wiki/codes/"
+          },
+          {
+            "cells": [
+              "50KLIKES",
+              "See the linked source report",
+              "Unconfirmed"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "50klikes-2026-11-30",
+            "evidenceRefs": [
+              "ev_039",
+              "ev_161"
+            ],
+            "observedAt": "2026-11-30T15:15:00.151Z",
+            "sourceUrl": "https://a-bizarre-run.wiki/codes/"
+          },
+          {
+            "cells": [
+              "FIXEDANTITEAM",
+              "See the linked source report",
+              "Unconfirmed"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "fixedantiteam-2026-11-30",
+            "evidenceRefs": [
+              "ev_039",
+              "ev_161"
+            ],
+            "observedAt": "2026-11-30T15:15:00.151Z",
+            "sourceUrl": "https://a-bizarre-run.wiki/codes/"
+          },
+          {
+            "cells": [
+              "CONSOLEFIX",
+              "See the linked source report",
+              "Unconfirmed"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "consolefix-2026-11-30",
+            "evidenceRefs": [
+              "ev_161"
+            ],
+            "observedAt": "2026-11-30T15:15:05.789Z",
+            "sourceUrl": "https://beebom.com/a-bizarre-run-codes/"
+          },
+          {
+            "cells": [
+              "100KLIKES",
+              "See the linked source report",
+              "Unconfirmed"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "100klikes-2026-11-30",
+            "evidenceRefs": [
+              "ev_039",
+              "ev_161"
+            ],
+            "observedAt": "2026-11-30T15:15:00.151Z",
+            "sourceUrl": "https://a-bizarre-run.wiki/codes/"
+          }
+        ],
+        "lastCheckedAt": "2026-11-30"
+      }
+    },
+    {
+      "id": "sources",
+      "title": "Sources, status, and freshness",
+      "body": "A code status is a report from a named guide, not a result observed in a game session. This distinction matters: for example, 350KLIKES has conflicting reward quantities, while guides disagree about whether several older entries remain active.",
+      "items": [
+        {
+          "title": "Compare the reports",
+          "body": "The [A Bizarre Run Wiki code list](https://a-bizarre-run.wiki/codes/) records differences between guides; [Beebom’s code guide](https://beebom.com/a-bizarre-run-codes/) lists rewards and redemption instructions. Their reports are evidence to compare, not proof that a code redeems."
+        },
+        {
+          "title": "Read each timestamp carefully",
+          "body": "The last checked date above is the date of this source review. It does not mean each code was tested on that date. Open the linked source for its own wording and report date before treating an entry as current."
+        },
+        {
+          "title": "Unconfirmed means unresolved",
+          "body": "Unconfirmed codes remain visible when sources disagree about availability or rewards. No report is silently promoted to confirmed, and a listed reward is not a promise that the game will grant it."
+        },
+        {
+          "title": "What this page cannot verify",
+          "body": "Public guides can disagree or become stale between reviews. This page does not access player accounts, redeem codes for you, or claim first-hand results from a game session."
+        }
+      ]
+    },
+    {
+      "id": "redeem",
+      "title": "Redeem a code in game",
+      "body": "Public guides describe the game’s Codes menu and Redeem button, but differ on when the menu becomes available. Follow the game’s own labels and use the code exactly as printed.",
+      "steps": [
+        {
+          "title": "Finish the tutorial",
+          "body": "Guides say to complete the tutorial before looking for codes; IGN also reports reaching Stage 2 in 3 races. If the menu is absent, progress further in the game rather than assuming the code itself is invalid."
+        },
+        {
+          "title": "Open Codes",
+          "body": "In the lobby, open the Codes menu. Guides place it in the lower menu or shop area, so use the visible in-game Codes label if its position differs."
+        },
+        {
+          "title": "Enter the string",
+          "body": "Copy the code spelling and capitalization from the table into the game’s code field. Check for leading or trailing spaces before continuing."
+        },
+        {
+          "title": "Press Redeem",
+          "body": "Select the Redeem button. The game, not this reference page, determines whether the code is accepted and grants the listed reward."
+        }
+      ]
+    },
+    {
+      "id": "when-a-code-fails",
+      "title": "When a code fails",
+      "body": "A rejected code does not identify its own cause. Check the entry and the game state before deciding whether a public report is outdated.",
+      "items": [
+        {
+          "title": "Check spelling",
+          "body": "Compare every letter and remove accidental spaces. A near-match is not the exact code string."
+        },
+        {
+          "title": "Check access",
+          "body": "If the Codes menu is missing, confirm that the tutorial and any reported progression requirement are complete."
+        },
+        {
+          "title": "Allow for changed servers",
+          "body": "One guide suggests rejoining after an update; this is a troubleshooting suggestion, not a confirmed requirement for every code."
+        },
+        {
+          "title": "Recheck conflicting reports",
+          "body": "A code marked unconfirmed here may have mixed active and expired listings. Compare the dated source links rather than treating one label as a guarantee."
+        }
+      ]
+    },
+    {
+      "id": "about-this-reference",
+      "title": "An unofficial reference",
+      "body": "Codes Bizarre Run is an independent site run by its owner. It is not affiliated with Roblox, the game’s developers, or the named guide publishers. The page compares public reports so players can see where code and reward claims agree or conflict.",
+      "items": [
+        {
+          "title": "How to use the information",
+          "body": "Use the table to choose a code to try, then redeem it in the game yourself. Public reporting can help you judge what to test; only the game can return an accepted-code result to your account."
+        },
+        {
+          "title": "Corrections",
+          "body": "If a code or reward report looks wrong, use the [contact page](/contact/) and include the code, the source you checked, and the result the game showed. Do not send account credentials."
+        }
+      ]
+    },
+    {
+      "id": "sources-and-follow-up",
+      "title": "Check the original reports",
+      "body": "For the underlying reports, compare the [A Bizarre Run Wiki](https://a-bizarre-run.wiki/codes/) with [Beebom](https://beebom.com/a-bizarre-run-codes/), [TechWiser](https://techwiser.com/a-bizarre-run-codes/), and [IGN](https://www.ign.com/wikis/a-bizarre-run-roblox/A_Bizarre_Run_Codes). Their entries can change after this review, so consult the publisher’s page for its current wording."
+    },
+    {
+      "id": "return-to-codes",
+      "title": "Ready to check a code?",
+      "body": "Use the table above to pick an entry to try.",
+      "items": [
+        {
+          "title": "View code status",
+          "body": "Return to the code list at the top of this page."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Are these codes confirmed to work?",
+      "answer": "No. The entries summarize public reports and are marked unconfirmed where no in-game result is available or sources conflict. Try a code in the game to learn whether it is accepted for your account."
+    },
+    {
+      "question": "Why do guides list different rewards?",
+      "answer": "Some guides report different quantities or items for the same string. The table preserves those differences instead of choosing a reward without evidence."
+    },
+    {
+      "question": "Why might the Codes menu be missing?",
+      "answer": "Public redemption instructions say the tutorial must be completed; IGN also reports a progression condition. Check the game’s menus after progressing, since those requirements are guide reports, not independently verified here."
+    },
+    {
+      "question": "Can a code stop working after it is listed?",
+      "answer": "Yes. The source pages themselves show status disagreements and reports can become outdated. Check the linked publisher pages and the in-game response when you redeem."
+    },
+    {
+      "question": "What should I do if a code is rejected?",
+      "answer": "Check its spelling and spaces, make sure the Codes menu is available, and compare the dated reports. A rejection may reflect an expired code or another game condition; this page cannot diagnose your account."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "Codes Bizarre Run: A Bizarre Run Codes",
+        "description": "An unofficial reference to reported A Bizarre Run codes, rewards, status disagreements, and redemption steps.",
+        "mainEntityOfPage": "https://site.example/",
+        "author": {
+          "@type": "Organization",
+          "name": "Codes Bizarre Run"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Codes Bizarre Run"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Are these codes confirmed to work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The entries summarize public reports and are marked unconfirmed where no in-game result is available or sources conflict. Try a code in the game to learn whether it is accepted for your account."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why do guides list different rewards?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Some guides report different quantities or items for the same string. The table preserves those differences instead of choosing a reward without evidence."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why might the Codes menu be missing?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Public redemption instructions say the tutorial must be completed; IGN also reports a progression condition. Check the game’s menus after progressing, since those requirements are guide reports, not independently verified here."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can a code stop working after it is listed?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The source pages themselves show status disagreements and reports can become outdated. Check the linked publisher pages and the in-game response when you redeem."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What should I do if a code is rejected?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Check its spelling and spaces, make sure the Codes menu is available, and compare the dated reports. A rejection may reflect an expired code or another game condition; this page cannot diagnose your account."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "hero": {
+    "src": "/images/a-bizarre-run-game-thumbnail.png",
+    "alt": "Official Roblox game thumbnail for A Bizarre Run, showing the game artwork",
+    "caption": "A Bizarre Run game thumbnail",
+    "credit": "Roblox game thumbnail for A Bizarre Run",
+    "sourceUrl": "https://tr.rbxcdn.com/180DAY-ec727e6785e86e0efd97a68932b9cafd/768/432/Image/Png/noFilter"
+  }
+}

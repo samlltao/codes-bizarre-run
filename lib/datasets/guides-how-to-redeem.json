@@ -1,0 +1,26 @@
+{
+ "collection": "guides-how-to-redeem",
+ "observedAt": "2026-12-01T08:46:52.259Z",
+ "recordCount": 1,
+ "records": [
+  {
+   "name": "A Bizarre Run Code Redemption",
+   "fields": {
+    "launch-step": "Launch A Bizarre Run",
+    "tutorial-requirement": "Complete the tutorial",
+    "combat-tutorial": "Optional",
+    "race-requirement": "Reach Stage 2 in 3 races",
+    "open-code-entry": "Click Codes in the lobby",
+    "copy-step": "Copy the code",
+    "code-entry": "Paste the code into the Enter Code Here... bar",
+    "submit-action": "Click Redeem!",
+    "possible-rewards": "Cash, Spin Tickets, Rokakaka Fruit, Shiny Arrow, Normal Arrows",
+    "most-common-failure": "Expired code",
+    "other-failure-cause": "Typo in the code",
+    "spacing-check": "Check for hidden spaces before or after the code",
+    "expiry-timing": "Codes with unknown expiry dates may stop working at any time"
+   },
+   "sourceUrl": "https://www.ign.com/wikis/a-bizarre-run-roblox/A_Bizarre_Run_Codes"
+  }
+ ]
+}
