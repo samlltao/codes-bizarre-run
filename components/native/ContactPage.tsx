@@ -16,6 +16,7 @@ export function ContactPage({ config, route, content }: NativeRouteProps) {
       {content.sections.map(({ id, title, body, items, image }) => <section className={image ? 'contact-support' : 'contact-guidance'} key={id} id={id}>
         <div><h2>{title}</h2><CopyParagraphs text={body} /></div>
         {items && <dl>{items.map(item => <div key={item.title}><dt>{item.title}</dt><dd><CopyParagraphs text={item.body} /></dd></div>)}</dl>}
+        {id === 'messages' && <p>See <a href="/updates/">Code updates</a> for how we check changes and what to include in a correction.</p>}
         {image && <figure><Image src={image.src} alt={image.alt} width={640} height={360} />{image.credit && <figcaption><a href={image.sourceUrl}>{image.credit}</a></figcaption>}</figure>}
       </section>)}
     </main>

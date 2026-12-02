@@ -50,7 +50,7 @@
       "title": "Codes Bizarre Run Contact | Send a Report",
       "description": "Send a message to Codes Bizarre Run about a code listing, a site issue, or a privacy request.",
       "index": false,
-      "canonical": "/https://site.example/contact/",
+      "canonical": "/contact/",
       "navLabel": "Codes Bizarre Run Contact | Send a Report",
       "routeArchetype": "article_guide",
       "indexPolicy": "noindex",
@@ -77,7 +77,7 @@
       "title": "Codes Bizarre Run Privacy",
       "description": "See how Codes Bizarre Run handles contact messages and how to request deletion.",
       "index": false,
-      "canonical": "/https://site.example/privacy/",
+      "canonical": "/privacy/",
       "navLabel": "Codes Bizarre Run Privacy",
       "routeArchetype": "legal",
       "indexPolicy": "noindex",
@@ -104,7 +104,7 @@
       "title": "Codes Bizarre Run Terms",
       "description": "Read the terms for using the Codes Bizarre Run code reference and its contact form.",
       "index": false,
-      "canonical": "/https://site.example/terms/",
+      "canonical": "/terms/",
       "navLabel": "Codes Bizarre Run Terms",
       "routeArchetype": "legal",
       "indexPolicy": "noindex",
@@ -124,12 +124,27 @@
       "verdict": "not_applicable",
       "publicExposure": true,
       "lastModified": "2026-12-01"
+    },
+    {
+      "path": "/updates/",
+      "contentKey": "updates",
+      "role": "guide",
+      "title": "A Bizarre Run Codes Updates and Change History",
+      "description": "See what changed in A Bizarre Run codes, when each change was observed, and which sources support it. Check current status before redeeming in-game.",
+      "index": true,
+      "navLabel": "Code updates",
+      "lastModified": "2026-12-02",
+      "canonical": "/updates/"
     }
   ],
   "nav": [
     {
       "label": "Code status",
       "href": "/"
+    },
+    {
+      "label": "Code updates",
+      "href": "/updates/"
     }
   ],
   "navGroups": [],
@@ -1043,6 +1058,10 @@
         {
           "label": "Code status",
           "href": "/"
+        },
+        {
+          "label": "Code updates",
+          "href": "/updates/"
         }
       ]
     },

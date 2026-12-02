@@ -14,6 +14,7 @@ _(none yet)_
 _(none yet)_
 
 ## Product decisions
+- 2026-12-02 · Maker chose build: Fix the metadata generation used by Contact, Privacy, and Terms so each initial HTML head has exactly one absolute, self-referencing HTTPS canonical. Inspect wh — why: The approved copy defines absolute canonicals for all three support pages, but QA reports path-only values on the served pages. The PRD lists no production domain, so site.example in the approved copy is a fixture, not a production host. Th (from run_3719105c-fd7-infra-qa)
 - 2026-12-01 · Maker chose build: Patch the actual / lookup form and dataset. Attach data-jtbd-action="primary" to the visible Find code submit button used by visitors and expose actual lookup s — why: The approved lookup and design already require a client-side query, dated per-code evidence, and separate reports when sources disagree. The recorded CodeLookup renders data-tool-primary without the JTBD action hook and puts its success/cou (from run_156f58e8-4d1-infra-qa)
 - 2026-12-01 · Show each disputed reward or availability report within the same lookup row, with its source named and linked and the overall status marked Unconfirmed. — why: The A Bizarre Run Wiki and Beebom give different rewards for 350KLIKES, and a player needs both reports before deciding whether to redeem it. (from run_156f58e8-4d1-infra-qa)
 

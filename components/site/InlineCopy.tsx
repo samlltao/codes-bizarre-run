@@ -2,7 +2,7 @@ import { Fragment } from 'react';
 
 // The approved copy uses inline Markdown links and emphasis, not raw HTML.
 export function InlineCopy({ text }: { text: string }) {
-  return text.split(/(\[[^\]]+\]\((?:https?:\/\/|\/|#)[^\s)]+\)|\*\*[^*]+\*\*|`[^`]+`)/g).map((part, index) => {
+  return text.split(/(\[[^\]]+\]\([^)]+\)|\*\*[^*]+\*\*|`[^`]+`)/g).map((part, index) => {
     const link = /^\[([^\]]+)\]\(([^)]+)\)$/.exec(part);
     if (link) return <a key={index} href={link[2]}>{link[1]}</a>;
     if (part.startsWith('**') && part.endsWith('**')) return <strong key={index}>{part.slice(2, -2)}</strong>;
