@@ -1,7 +1,7 @@
 'use client';
 
 import { reportSiteEvent } from '../../lib/site-events';
-import { useRef, useState, type FormEvent } from 'react';
+import { useEffect, useRef, useState, type FormEvent } from 'react';
 import { capabilityById, capabilityRunners } from '@/lib/capabilities';
 import type { PageTable } from '@/lib/content';
 import type { UiStrings } from '@/lib/ui-strings';
@@ -24,25 +24,35 @@ export function CodeLookup({ table, title, headingId, description, ui }: { table
   const ready = Boolean(query.trim());
   const state = searchFailed ? 'error' : !matches ? 'idle' : rows.length ? 'success' : 'empty';
 
+  const reportedMatches = useRef<Set<string> | null>(null);
+
+  useEffect(() => {
+    if (matches === null || matches === reportedMatches.current) return;
+    reportedMatches.current = matches;
+    reportSiteEvent('task_complete', {
+      task_type: 'code_lookup',
+      result_status: matches.size ? 'success' : 'empty',
+    });
+  }, [matches]);
+
   async function findCode(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     if (!ready) {
       input.current?.focus();
       return;
     }
-    reportSiteEvent('task_start', { task_type: 'code_lookup' });
     setSearchFailed(false);
     setPage(0);
     setCopied(null);
     setCopyStatus('');
     try {
+      reportSiteEvent('task_start', { task_type: 'code_lookup' });
       const response = await capabilityRunners[toolId]({ query: query.trim() }, {
         dataset: table,
         params: capabilityById(toolId)?.params ?? {},
       });
       if (response.status !== 'success' && response.status !== 'empty') throw new Error('Lookup failed');
       setMatches(new Set(response.table?.rows.map((row) => row.cells[0].toLowerCase())));
-      reportSiteEvent('task_complete', { task_type: 'code_lookup', result_status: response.table?.rows.length ? 'success' : 'empty' });
     } catch {
       setSearchFailed(true);
       setMatches(null);
