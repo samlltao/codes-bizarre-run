@@ -240,7 +240,8 @@ export function isPreviewDeployment(): boolean {
 export function absoluteSiteUrl(path: string): string {
   let pathname = path || "/";
   try {
-    pathname = new URL(path).pathname;
+    // A generated canonical can have a route slash before its absolute URL.
+    pathname = new URL(path.replace(/^\/(?=https?:\/\/)/i, "")).pathname;
   } catch {
     if (!pathname.startsWith("/")) pathname = `/${pathname}`;
   }
