@@ -42,6 +42,9 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
                   <div>
                     <h2 id={`${section.id}-heading`}>{section.title}</h2>
                     <CopyParagraphs text={section.body} />
+                    {section.id === 'sources-and-follow-up' && (
+                      <p>For what changed since your last visit, see <a href="/updates/">Code updates</a>.</p>
+                    )}
                     {section.steps?.length ? (
                       <ol className="guide-steps">
                         {section.steps.map((step) => (

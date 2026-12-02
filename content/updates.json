@@ -1,0 +1,82 @@
+{
+  "title": "A Bizarre Run Codes Updates and Change History",
+  "description": "See what changed in A Bizarre Run codes, when each change was observed, and which sources support it. Check current status before redeeming in-game.",
+  "h1": "A Bizarre Run Codes Updates",
+  "heroText": "No dated code change is documented in the records shown here. The last checked date is not provided, so check the homepage code table for current status before redeeming.",
+  "ctas": [
+    {
+      "label": "Open the code table",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "use-this-guide",
+      "title": "Use the history in three steps",
+      "body": "Trace a code’s record, then check its current listing before you decide whether to try it.",
+      "items": [
+        {
+          "title": "Find the code",
+          "body": "Look for it in the change history below."
+        },
+        {
+          "title": "Check dated sources",
+          "body": "Open the linked sources and compare what each reported on its observation date."
+        },
+        {
+          "title": "Confirm current status",
+          "body": "Open the [homepage code table](/) to see the current status and reported reward."
+        }
+      ]
+    },
+    {
+      "id": "change-history",
+      "title": "Observed code records",
+      "body": "No code-specific before-and-after records or dated source observations are available to show here. Treat this as a record gap, not evidence that a code or reward changed.",
+      "items": [
+        {
+          "title": "Baseline",
+          "body": "No baseline code, observation date, source link, status, reward, or reason for a change is provided in the available records."
+        }
+      ]
+    },
+    {
+      "id": "editorial-checks",
+      "title": "How updates are checked",
+      "body": "Updates are supported by checking public evidence for each code and recording the observation date, status, reward, and reason for any change. Relevant public sources include the [official A Bizarre Run game page](https://www.roblox.com/games/108055619068945/A-Bizarre-Run) and public game guides. No dated reports from two sources, source links to specific claims, or conflicting reports are available here to compare. When reports cannot establish a code’s status, label it Unconfirmed rather than treating a claim as verified."
+    },
+    {
+      "id": "questions",
+      "title": "Questions about code updates",
+      "body": "Use these notes to interpret an update record.",
+      "items": [
+        {
+          "title": "Why did a code’s status change?",
+          "body": "A status should change when new evidence supports a different result, such as a dated observation or a reported redemption outcome. The record should explain the reason; no code-specific reason is available here."
+        },
+        {
+          "title": "What does Unconfirmed mean?",
+          "body": "Available evidence does not establish the code’s status. It is not a claim that the code works or has expired."
+        },
+        {
+          "title": "Why might rewards differ across sources?",
+          "body": "Sources may report different rewards. Compare their dated evidence; if the conflict is unresolved, keep the code Unconfirmed rather than presenting one report as settled."
+        },
+        {
+          "title": "What does last checked mean?",
+          "body": "It is the date an editor last reviewed the available evidence for the page or entry. It does not guarantee that the game’s status has not changed since."
+        },
+        {
+          "title": "How do I report a correction?",
+          "body": "Use the [contact page](/contact/) to report the code, what you found, and supporting source links. Do not include passwords or login details."
+        }
+      ]
+    },
+    {
+      "id": "check-current-codes",
+      "title": "Check codes before redeeming",
+      "body": "Visit the [homepage code table](/) to check the latest listed status and copy a code to try in the game’s Codes menu."
+    }
+  ]
+}
