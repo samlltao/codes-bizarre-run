@@ -5,14 +5,16 @@ import { useEffect, useRef, useState, type FormEvent } from 'react';
 import { capabilityById, capabilityRunners } from '@/lib/capabilities';
 import type { PageTable } from '@/lib/content';
 import type { UiStrings } from '@/lib/ui-strings';
-import { CopyParagraphs, InlineCopy } from '@/components/site/InlineCopy';
+import { InlineCopy } from '@/components/site/InlineCopy';
 
 const toolId = 'code-lookup';
 const pageSize = 3;
 
-export function CodeLookup({ table, title, headingId, description, ui }: { table: PageTable; title: string; headingId: string; description: string; ui: UiStrings }) {
+export function CodeLookup({ table, title, headingId, ui }: { table: PageTable; title: string; headingId: string; ui: UiStrings }) {
   const input = useRef<HTMLInputElement>(null);
   const [query, setQuery] = useState('');
+  const [missingQuery, setMissingQuery] = useState(false);
+  const [busy, setBusy] = useState(false);
   const [matches, setMatches] = useState<Set<string> | null>(null);
   const [searchFailed, setSearchFailed] = useState(false);
   const [copied, setCopied] = useState<number | null>(null);
@@ -22,7 +24,7 @@ export function CodeLookup({ table, title, headingId, description, ui }: { table
   const pageCount = Math.ceil(rows.length / pageSize);
   const pageRows = rows.slice(page * pageSize, (page + 1) * pageSize);
   const ready = Boolean(query.trim());
-  const state = searchFailed ? 'error' : !matches ? 'idle' : rows.length ? 'success' : 'empty';
+  const state = busy ? 'working' : missingQuery || searchFailed ? 'error' : !matches ? 'idle' : rows.length ? 'success' : 'empty';
 
   const reportedMatches = useRef<Set<string> | null>(null);
 
@@ -37,10 +39,14 @@ export function CodeLookup({ table, title, headingId, description, ui }: { table
 
   async function findCode(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
+    if (busy) return;
     if (!ready) {
+      setMissingQuery(true);
       input.current?.focus();
       return;
     }
+    setMissingQuery(false);
+    setBusy(true);
     setSearchFailed(false);
     setPage(0);
     setCopied(null);
@@ -56,6 +62,8 @@ export function CodeLookup({ table, title, headingId, description, ui }: { table
     } catch {
       setSearchFailed(true);
       setMatches(null);
+    } finally {
+      setBusy(false);
     }
   }
 
@@ -82,8 +90,9 @@ export function CodeLookup({ table, title, headingId, description, ui }: { table
         <form className="lookup-form" onSubmit={findCode}>
           <div className="lookup-input">
             <label className="sr-only" htmlFor="code-query">{ui.lookupLabel}</label>
-            <input ref={input} id="code-query" name="query" data-tool-input="query" type="search" placeholder={ui.lookupLabel} value={query} onChange={(event) => {
+            <input ref={input} id="code-query" name="query" data-tool-input="query" type="search" placeholder={ui.lookupLabel} value={query} readOnly={busy} aria-invalid={missingQuery || undefined} aria-describedby={missingQuery ? "code-query-error" : undefined} onChange={(event) => {
               setQuery(event.target.value);
+              setMissingQuery(false);
               setSearchFailed(false);
               if (!event.target.value.trim()) {
                 setMatches(null);
@@ -91,7 +100,9 @@ export function CodeLookup({ table, title, headingId, description, ui }: { table
               }
             }} autoComplete="off" autoCapitalize="off" spellCheck={false} />
           </div>
-          <button data-tool-primary data-jtbd-action="run" type="submit" aria-disabled={!ready} className="button button--primary">{ready ? ui.lookupAction : ui.lookupWaiting}</button>
+          <button data-tool-primary data-jtbd-action="run" type="submit" aria-disabled={busy || undefined} className="button button--primary">{busy ? ui.lookupSearching : ready ? ui.lookupAction : ui.lookupWaiting}</button>
+          {missingQuery && <p id="code-query-error" className="lookup-feedback" role="alert">{ui.lookupMissingQuery}</p>}
+          {busy && <p className="lookup-feedback" role="status">{ui.lookupSearching}</p>}
         </form>
       </div>
       {checked && <p className="lookup-date">{ui.lookupChecked} <time dateTime={date}>{checked}</time></p>}
@@ -127,7 +138,6 @@ export function CodeLookup({ table, title, headingId, description, ui }: { table
           <button type="button" className="copy-button" disabled={page + 1 >= pageCount} onClick={() => setPage(page + 1)}>{ui.lookupNext}</button>
         </div>}
       </div>
-      <div className="lookup-note"><CopyParagraphs text={description} /></div>
     </div>
   );
 }

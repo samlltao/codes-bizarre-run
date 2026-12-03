@@ -37,6 +37,8 @@ const primary = {
   lookupLabel: 'Enter a code',
   lookupWaiting: 'Enter a code to find',
   lookupAction: 'Find code',
+  lookupSearching: 'Finding code…',
+  lookupMissingQuery: 'Enter a code to search the list.',
   lookupUnavailable: 'The lookup could not run. You can still browse the entries below.',
   lookupNoResult: 'No matching code. Check the spelling or try part of the code.',
   lookupPages: 'Code table pages',

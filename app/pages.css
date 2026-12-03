@@ -8,14 +8,19 @@
 .lookup-head p { grid-column: 1; color: var(--text-muted); }
 .lookup-date { color: var(--text-muted); font-size: 14px; font-variant-numeric: tabular-nums; }
 .lookup-form { display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: end; gap: var(--s3); margin-block: var(--s4) var(--s3); }
+.lookup-form .lookup-feedback { grid-column: 1 / -1; font-size: 14px; }
+.lookup-form #code-query-error { color: #902c24; }
 .lookup-input { min-width: 0; }
 .lookup-form :is(input,button) { width: 100%; }
+.lookup-form .button--primary:hover:not([aria-disabled="true"]) { background: var(--accent-pressed); }
+.lookup-form .button--primary[aria-disabled="true"] { color: var(--on-accent); background: var(--accent); border-color: transparent; opacity: .72; cursor: progress; }
 .lookup-form input, .contact-form :is(input,textarea) { display: block; width: 100%; min-height: 44px; padding: var(--s2) var(--s3); color: var(--text); background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-control); }
 .lookup-form input::placeholder { color: var(--text-muted); }
 .lookup-form input:hover, .contact-form :is(input,textarea):hover { border-color: var(--text); background: #f3f9f7; }
 .lookup-results { min-width: 0; }
 .lookup-message { padding-block: var(--s3); color: var(--text); }
-.lookup-note { margin-top: var(--s4); color: var(--text-muted); }
+.lookup-note { margin: var(--s4) var(--s5) 0; color: var(--text-muted); }
+.lookup-note p + p { margin-top: var(--s3); }
 .record-table { width: 100%; table-layout: fixed; border-collapse: collapse; text-align: left; }
 .lookup-results { overflow-x: auto; }
 .lookup-results table { min-width: 640px; }
