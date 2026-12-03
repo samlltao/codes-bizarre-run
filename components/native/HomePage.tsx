@@ -9,6 +9,9 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
   const ui = uiStringsFor(config.language);
   const { sections, faq, ctas } = content;
   const artwork = content.hero;
+  const firstSentenceEnd = content.heroText.indexOf('. ');
+  const lede = firstSentenceEnd < 0 ? content.heroText : content.heroText.slice(0, firstSentenceEnd + 1);
+  const introNotes = content.heroText.slice(lede.length).trim();
   const artworkImages = artwork ? imageDerivatives(artwork.src) : null;
 
   return (
@@ -17,7 +20,7 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
       <main id="main-content" className="code-page" tabIndex={-1}>
         <div className="hero wrap">
           <h1>{content.h1}</h1>
-          <p className="lead"><InlineCopy text={content.heroText} /></p>
+          <p className="lead"><InlineCopy text={lede} /></p>
         </div>
         {sections?.map((section, index) => (
           <div key={section.id}>
@@ -36,7 +39,13 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
             )}
             <section id={section.id} className={section.table ? 'wrap code-section' : `wrap home-section home-section--${section.id}`} aria-labelledby={`${section.id}-heading`}>
               {section.table ? (
-                <CodeLookup table={section.table} title={section.title} headingId={`${section.id}-heading`} description={section.body} ui={ui} />
+                <>
+                  <CodeLookup table={section.table} title={section.title} headingId={`${section.id}-heading`} ui={ui} />
+                  <div className="lookup-note">
+                    <CopyParagraphs text={section.body} />
+                    {introNotes && <CopyParagraphs text={introNotes} />}
+                  </div>
+                </>
               ) : (
                 <div className={section.id === 'redeem' && artwork ? 'redeem-layout' : 'reading'}>
                   <div>
