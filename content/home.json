@@ -410,17 +410,7 @@
     {
       "id": "about-this-reference",
       "title": "An unofficial reference",
-      "body": "Codes Bizarre Run is an independent site run by its owner. It is not affiliated with Roblox, the game’s developers, or the named guide publishers. The page compares public reports so players can see where code and reward claims agree or conflict.",
-      "items": [
-        {
-          "title": "How to use the information",
-          "body": "Use the table to choose a code to try, then redeem it in the game yourself. Public reporting can help you judge what to test; only the game can return an accepted-code result to your account."
-        },
-        {
-          "title": "Corrections",
-          "body": "If a code or reward report looks wrong, use the [contact page](/contact/) and include the code, the source you checked, and the result the game showed. Do not send account credentials."
-        }
-      ]
+      "body": "Codes Bizarre Run is an independent site run by its owner. It is not affiliated with Roblox, the game’s developers, or the named guide publishers. For what to include when reporting a correction, see [What to include](/contact/#messages)."
     },
     {
       "id": "sources-and-follow-up",
