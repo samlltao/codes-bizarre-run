@@ -20,7 +20,7 @@
         },
         {
           "title": "3. Read the result before moving on",
-          "body": "After submitting, read any feedback the game displays. If it explicitly confirms redemption, use that as your result. If it reports a problem or gives no clear confirmation, don’t count the reward as received. The exact wording of the current success message is **Unconfirmed**."
+          "body": "After submitting, read any feedback the game displays. If it explicitly confirms redemption, use that as your result. If it reports a problem or gives no clear confirmation, don’t count the reward as received."
         },
         {
           "title": "Can Codes Bizarre Run redeem it for me?",
@@ -31,7 +31,7 @@
     {
       "id": "redemption-help",
       "title": "What to do when redemption doesn’t go through",
-      "body": "**Unconfirmed:** No exact current-version error wording or message-to-cause mapping is documented here. Use the checks below to narrow down what happened rather than assigning a meaning to a message the guide hasn’t verified.",
+      "body": "**Unconfirmed:** The exact wording of current success and error messages, and which errors correspond to which causes, are unconfirmed. Use the checks below to narrow down what happened rather than assigning a meaning to a message the guide hasn’t verified.",
       "items": [
         {
           "title": "The game gives no clear reason",
