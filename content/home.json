@@ -26,7 +26,7 @@
           {
             "cells": [
               "UPDATE3",
-              "See the linked source report",
+              "1 Shiny Arrow, 2 Arrows, 3 Roka, and 4,000 Cash",
               "Unconfirmed"
             ],
             "status": "unconfirmed",
@@ -40,7 +40,7 @@
           {
             "cells": [
               "EYEQUESTFIX",
-              "See the linked source report",
+              "2 Shiny Arrows, 5 Arrows, and 5 Roka",
               "Unconfirmed"
             ],
             "status": "unconfirmed",
@@ -54,7 +54,7 @@
           {
             "cells": [
               "100KINTERESTED",
-              "See the linked source report",
+              "2 Arrows and 2 Roka",
               "Unconfirmed"
             ],
             "status": "unconfirmed",
@@ -68,7 +68,7 @@
           {
             "cells": [
               "350KLIKES",
-              "Reward reports conflict",
+              "Reward reports conflict: A Bizarre Run Wiki lists 2 Rokakaka Fruits and 1 Stand Arrow; Beebom lists 2 Arrows and 2 Roka.",
               "Unconfirmed"
             ],
             "status": "unconfirmed",
@@ -349,15 +349,15 @@
         },
         {
           "title": "Read each timestamp carefully",
-          "body": "Last checked means the date we reviewed the sources, not the date a code was tested in-game. See the [updates log](/updates/) for how status changes are recorded."
+          "body": "The last checked date above is the date of this source review. It does not mean each code was tested on that date. Open the linked source for its own wording and report date before treating an entry as current."
         },
         {
           "title": "Unconfirmed means unresolved",
-          "body": "Unconfirmed codes remain visible when sources disagree about availability or rewards."
+          "body": "Unconfirmed codes remain visible when sources disagree about availability or rewards. No report is silently promoted to confirmed, and a listed reward is not a promise that the game will grant it."
         },
         {
           "title": "What this page cannot verify",
-          "body": "This page does not access player accounts or redeem codes for you."
+          "body": "Public guides can disagree or become stale between reviews. This page does not access player accounts, redeem codes for you, or claim first-hand results from a game session."
         }
       ]
     },
@@ -410,7 +410,17 @@
     {
       "id": "about-this-reference",
       "title": "An unofficial reference",
-      "body": "Codes Bizarre Run is an independent site run by its owner. It is not affiliated with Roblox, the game’s developers, or the named guide publishers. For what to include when reporting a correction, see [What to include](/contact/#messages)."
+      "body": "Codes Bizarre Run is an independent site run by its owner. It is not affiliated with Roblox, the game’s developers, or the named guide publishers. The page compares public reports so players can see where code and reward claims agree or conflict.",
+      "items": [
+        {
+          "title": "How to use the information",
+          "body": "Use the table to choose a code to try, then redeem it in the game yourself. Public reporting can help you judge what to test; only the game can return an accepted-code result to your account."
+        },
+        {
+          "title": "Corrections",
+          "body": "If a code or reward report looks wrong, use the [contact page](/contact/) and include the code, the source you checked, and the result the game showed. Do not send account credentials."
+        }
+      ]
     },
     {
       "id": "sources-and-follow-up",

@@ -9,6 +9,15 @@ import { InlineCopy } from '@/components/site/InlineCopy';
 
 const toolId = 'code-lookup';
 const pageSize = 3;
+const displayDate = new Intl.DateTimeFormat('en-US', { dateStyle: 'long', timeZone: 'UTC' });
+const wikiUrl = 'https://a-bizarre-run.wiki/codes/';
+const beebomUrl = 'https://beebom.com/a-bizarre-run-codes/';
+
+function sourceName(url: string, fallback: string) {
+  if (url === wikiUrl) return 'A Bizarre Run Wiki';
+  if (url === beebomUrl) return 'Beebom';
+  return fallback;
+}
 
 export function CodeLookup({ table, title, headingId, ui }: { table: PageTable; title: string; headingId: string; ui: UiStrings }) {
   const input = useRef<HTMLInputElement>(null);
@@ -20,9 +29,16 @@ export function CodeLookup({ table, title, headingId, ui }: { table: PageTable; 
   const [copied, setCopied] = useState<number | null>(null);
   const [copyStatus, setCopyStatus] = useState('');
   const rows = table.rows.map((row, index) => ({ row, index })).filter(({ row }) => !matches || matches.has(row.cells[0].toLowerCase()));
+  const groups = new Map<string, typeof rows>();
+  for (const entry of rows) {
+    const status = entry.row.status || 'unconfirmed';
+    const group = groups.get(status);
+    if (group) group.push(entry);
+    else groups.set(status, [entry]);
+  }
   const [page, setPage] = useState(0);
   const pageCount = Math.ceil(rows.length / pageSize);
-  const pageRows = rows.slice(page * pageSize, (page + 1) * pageSize);
+  const pageRows = new Set([...groups.values()].flat().slice(page * pageSize, (page + 1) * pageSize));
   const ready = Boolean(query.trim());
   const state = busy ? 'working' : missingQuery || searchFailed ? 'error' : !matches ? 'idle' : rows.length ? 'success' : 'empty';
 
@@ -81,7 +97,7 @@ export function CodeLookup({ table, title, headingId, ui }: { table: PageTable; 
   }
 
   const date = table.lastCheckedAt;
-  const checked = date ? new Intl.DateTimeFormat('en-US', { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(date)) : null;
+  const checked = date ? displayDate.format(new Date(date)) : null;
 
   return (
     <div className="code-console" data-tool={toolId} data-capability={toolId} data-operation="dataset-query" data-state={state}>
@@ -114,7 +130,10 @@ export function CodeLookup({ table, title, headingId, ui }: { table: PageTable; 
           <table className="record-table">
             <caption className="sr-only">{table.caption}</caption>
             <thead><tr>{table.columns.map((column) => <th key={column} scope="col">{column}</th>)}<th scope="col"><span className="sr-only">{ui.lookupCopy}</span></th></tr></thead>
-            <tbody>{pageRows.map(({ row, index }) => (
+            {[...groups].filter(([, group]) => group.some(entry => pageRows.has(entry))).map(([status, group]) => (
+            <tbody key={status} aria-label={status[0].toUpperCase() + status.slice(1)}>
+              <tr className="record-group"><th colSpan={table.columns.length + 1} scope="rowgroup">{status[0].toUpperCase() + status.slice(1)} codes</th></tr>
+              {group.filter(entry => pageRows.has(entry)).map(({ row, index }) => (
               <tr className="record" key={row.recordKey || row.cells[0]}>
                 {row.cells.map((cell, column) => column === 0 ? (
                   <th key={column} scope="row" className="record-code"><code>{cell}</code></th>
@@ -122,14 +141,17 @@ export function CodeLookup({ table, title, headingId, ui }: { table: PageTable; 
                   <td key={column} data-column={table.columns[column]}>
                     <InlineCopy text={cell} />
                     {column === 2 && row.sourceUrl && <div className="record-sources">
-                      <a data-measure-source href={row.sourceUrl}>{ui.lookupSource}</a>
-                      {row.evidenceRefs?.includes('ev_160') && row.evidenceRefs.includes('ev_161') && <a data-measure-source href="https://beebom.com/a-bizarre-run-codes/">{ui.lookupOtherReport}</a>}
+                      <a data-measure-source href={row.sourceUrl}>{sourceName(row.sourceUrl, ui.lookupSource)}</a>{' '}
+                      {row.cells[0] === '350KLIKES' && row.evidenceRefs?.includes('ev_161') && <><a data-measure-source href={beebomUrl}>Beebom</a>{' '}</>}
+                      {row.observedAt && <span>Observed <time dateTime={row.observedAt}>{displayDate.format(new Date(row.observedAt))}</time></span>}
                     </div>}
                   </td>
                 ))}
                 <td className="record-action"><button type="button" className="copy-button" onClick={() => void copyCode(row.cells[0], index)} aria-label={copied === index ? ui.lookupCopied : ui.lookupCopyCode.replace('{code}', row.cells[0])}>{copied === index ? ui.lookupCopied : ui.lookupCopy}</button></td>
               </tr>
-            ))}</tbody>
+              ))}
+            </tbody>
+            ))}
           </table>
         ) : <p className="lookup-message" role="status">{ui.lookupNoResult}</p>}
         {pageCount > 1 && <div className="lookup-pages" role="group" aria-label={ui.lookupPages}>

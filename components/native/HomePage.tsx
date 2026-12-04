@@ -9,10 +9,13 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
   const ui = uiStringsFor(config.language);
   const { sections, faq, ctas } = content;
   const artwork = content.hero;
+  const gallery = config.assetPlan?.filter(({ route: page, role }) => page === route.path && role === 'gallery-media') ?? [];
   const firstSentenceEnd = content.heroText.indexOf('. ');
   const lede = firstSentenceEnd < 0 ? content.heroText : content.heroText.slice(0, firstSentenceEnd + 1);
   const introNotes = content.heroText.slice(lede.length).trim();
   const artworkImages = artwork ? imageDerivatives(artwork.src) : null;
+
+  const gallerySections = ['sources', 'redeem', 'when-a-code-fails'];
 
   return (
     <>
@@ -29,7 +32,7 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
                 <div className="reading">
                   <h2 id="faq-heading">{ui.frequentlyAskedQuestions}</h2>
                   {faq?.map(({ question, answer }) => (
-                    <details key={question} className="disclosure">
+                    <details key={question} className="disclosure" open>
                       <summary>{question}</summary>
                       <CopyParagraphs text={answer} />
                     </details>
@@ -101,6 +104,13 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
                 </div>
               )}
             </section>
+            {gallerySections.indexOf(section.id) !== -1 && gallery.length > 0 && (
+              <div className="wrap home-gallery">
+                {gallery.slice(gallerySections.indexOf(section.id) * 2, (gallerySections.indexOf(section.id) + 1) * 2).map(({ path, alt }) => (
+                  <img key={path} src={path} alt={alt} loading="lazy" decoding="async" />
+                ))}
+              </div>
+            )}
           </div>
         ))}
       </main>

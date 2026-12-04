@@ -109,3 +109,19 @@
 .lookup-pages { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--s2); margin-top: var(--s3); }
 .lookup-pages p { font-size: 14px; color: var(--text-muted); font-variant-numeric: tabular-nums; }
 .copy-button:disabled { background: var(--surface-alt); border-color: #b6c7ca; color: var(--text-muted); }
+
+.updates-page .reading p { max-inline-size: 64ch; }
+
+.home-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--s3);
+  margin-block: var(--s4);
+}
+.home-gallery img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 2 / 1;
+  object-fit: cover;
+}
+.record-table .record-group th { padding: var(--s2) var(--s3); background: var(--surface-alt); text-align: left; }
