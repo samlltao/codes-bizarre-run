@@ -135,6 +135,17 @@
       "navLabel": "Code updates",
       "lastModified": "2026-12-02",
       "canonical": "/updates/"
+    },
+    {
+      "path": "/guides/how-to-redeem/",
+      "contentKey": "guides-how-to-redeem",
+      "role": "guide",
+      "title": "How to Redeem A Bizarre Run Codes",
+      "description": "Find the Codes menu in A Bizarre Run, submit your code, check the in-game result, and see what to do when a redemption message appears.",
+      "index": true,
+      "navLabel": "Redemption steps",
+      "lastModified": "2026-12-04",
+      "canonical": "/guides/how-to-redeem/"
     }
   ],
   "nav": [
@@ -145,6 +156,10 @@
     {
       "label": "Code updates",
       "href": "/updates/"
+    },
+    {
+      "label": "Redemption steps",
+      "href": "/guides/how-to-redeem/"
     }
   ],
   "navGroups": [],

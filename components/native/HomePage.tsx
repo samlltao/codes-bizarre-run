@@ -51,6 +51,9 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
                   <div>
                     <h2 id={`${section.id}-heading`}>{section.title}</h2>
                     <CopyParagraphs text={section.body} />
+                    {section.id === 'redeem' && (
+                      <p>For more detail on entering a code and reading the game’s response, see <a href="/guides/how-to-redeem/">How to Redeem A Bizarre Run Codes</a>.</p>
+                    )}
                     {section.id === 'sources-and-follow-up' && (
                       <p>For what changed since your last visit, see <a href="/updates/">Code updates</a>.</p>
                     )}

@@ -42,6 +42,7 @@
 .home-section p + p, .document-section p + p, .terms-section p + p, .privacy-rights p + p { margin-top: var(--s3); }
 .copy-list { display: grid; gap: var(--s4); margin-top: var(--s5); }
 .copy-list li strong { display: block; margin-bottom: var(--s1); }
+.redemption-guide .copy-list li strong { display: inline; margin-bottom: 0; }
 .redeem-layout { display: grid; gap: var(--s5); }
 .redeem-artwork { margin: 0; max-width: 400px; }
 .redeem-artwork img { display: block; width: 100%; height: auto; border-radius: var(--radius-card); }
