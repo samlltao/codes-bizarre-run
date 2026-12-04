@@ -9,7 +9,8 @@
 .lookup-date { color: var(--text-muted); font-size: 14px; font-variant-numeric: tabular-nums; }
 .lookup-form { display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: end; gap: var(--s3); margin-block: var(--s4) var(--s3); }
 .lookup-form .lookup-feedback { grid-column: 1 / -1; font-size: 14px; }
-.lookup-form #code-query-error { color: #902c24; }
+.lookup-form #code-query-error { margin-top: var(--s1); color: #902c24; }
+.lookup-form:has(#code-query-error) { align-items: start; }
 .lookup-input { min-width: 0; }
 .lookup-form :is(input,button) { width: 100%; }
 .lookup-form .button--primary:hover:not([aria-disabled="true"]) { background: var(--accent-pressed); }

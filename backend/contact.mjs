@@ -36,7 +36,8 @@ export async function contact(request, env) {
   const start = now - now % windowSeconds;
   const expires = start + windowSeconds;
   try {
-    const source = request.headers.get('CF-Connecting-IP') || 'shared';
+    const visit = env.SHIPSITE_ENVIRONMENT === 'preview' && request.headers.get('x-shipsite-qa-visit');
+    const source = visit ? `qa:${visit}` : request.headers.get('CF-Connecting-IP') || 'shared';
     const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(`${start}:${source}`));
     const key = Array.from(new Uint8Array(digest), byte => byte.toString(16).padStart(2, '0')).join('');
     const slot = await env.DB.prepare(`INSERT INTO shipsite_contact_rate_limits (source_key, attempts, expires_at)
@@ -51,8 +52,10 @@ export async function contact(request, env) {
     const message = body.message.trim();
     const email = body.email?.trim() || null;
     if (!message || [...message].length > 4000 || (email && (email.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)))) return invalid();
-    const confirmation = await env.DB.prepare('INSERT INTO shipsite_contact_messages (id, message, email, created_at) VALUES (?, ?, ?, ?)')
-      .bind(crypto.randomUUID(), message, email, now).run();
+    const id = `msg_${crypto.randomUUID().replaceAll('-', '').slice(-16)}`;
+    const payload = JSON.stringify({ name: null, email, message });
+    const confirmation = await env.DB.prepare('INSERT INTO shipsite_contact_messages (id, path, payload, created_at, message, email) VALUES (?, ?, ?, ?, ?, ?)')
+      .bind(id, '/contact/', payload, new Date(now * 1000).toISOString(), message, email).run();
     if (!confirmation.success || confirmation.meta.changes !== 1) throw new Error('storage');
     return reply(201, { ok: true });
   } catch {
@@ -63,7 +66,7 @@ export async function contact(request, env) {
 export async function purgeContact(env, scheduledTime) {
   const now = Math.floor(scheduledTime / 1000);
   await env.DB.batch([
-    env.DB.prepare('DELETE FROM shipsite_contact_messages WHERE created_at <= ?').bind(now - 2592000),
+    env.DB.prepare('DELETE FROM shipsite_contact_messages WHERE created_at <= ?').bind(new Date((now - 2592000) * 1000).toISOString()),
     env.DB.prepare('DELETE FROM shipsite_contact_rate_limits WHERE expires_at <= ?').bind(now),
   ]);
 }

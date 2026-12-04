@@ -99,14 +99,14 @@ export function CodeLookup({ table, title, headingId, ui }: { table: PageTable; 
                 setPage(0);
               }
             }} autoComplete="off" autoCapitalize="off" spellCheck={false} />
+            {missingQuery && <p id="code-query-error" className="lookup-feedback" role="alert">{ui.lookupMissingQuery}</p>}
           </div>
           <button data-tool-primary data-jtbd-action="run" type="submit" aria-disabled={busy || undefined} className="button button--primary">{busy ? ui.lookupSearching : ready ? ui.lookupAction : ui.lookupWaiting}</button>
-          {missingQuery && <p id="code-query-error" className="lookup-feedback" role="alert">{ui.lookupMissingQuery}</p>}
           {busy && <p className="lookup-feedback" role="status">{ui.lookupSearching}</p>}
         </form>
       </div>
       {checked && <p className="lookup-date">{ui.lookupChecked} <time dateTime={date}>{checked}</time></p>}
-      <p className="sr-only" role="status">{copyStatus}</p>
+      <p className={copied === null && copyStatus ? "lookup-feedback" : "sr-only"} role="status">{copyStatus}</p>
       <div className="lookup-results" data-tool-result data-tool-output>
         {searchFailed && <p role="status" className="lookup-message">{ui.lookupUnavailable}</p>}
         {matches && rows.length > 0 && <p className="sr-only" role="status">{ui.lookupMatch}: {rows.length}</p>}
