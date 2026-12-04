@@ -1,0 +1,75 @@
+{
+  "title": "How to Redeem A Bizarre Run Codes",
+  "description": "Find the Codes menu in A Bizarre Run, submit your code, check the in-game result, and see what to do when a redemption message appears.",
+  "h1": "How to Redeem A Bizarre Run Codes",
+  "heroText": "Already have a code? Complete the in-game tutorial first. Then look for the Codes menu in A Bizarre Run.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "redemption-steps",
+      "title": "Enter your code in the game",
+      "body": "Keep the original code handy so you can compare it with what you enter.",
+      "items": [
+        {
+          "title": "1. Open Codes",
+          "body": "Once you’re back in the game after the tutorial, look for the label **Codes** among the available controls. Select it to open the code entry panel. **Unconfirmed:** the current location of the control and the icon, if any, that opens it. If you’re following a screenshot from another guide and the controls don’t match, use the labels you can see in your own game rather than relying on where the screenshot places the menu."
+        },
+        {
+          "title": "2. Enter the code and select Redeem",
+          "body": "Put only the code itself in the entry field, without the reward description or punctuation that surrounds it in a guide. If you pasted it, check where the selection started and ended before you select **Redeem**."
+        },
+        {
+          "title": "3. Read the result before moving on",
+          "body": "After submitting, read any feedback the game displays. If it explicitly confirms redemption, use that as your result. If it reports a problem or gives no clear confirmation, don’t count the reward as received. The exact wording of the current success message is **Unconfirmed**."
+        },
+        {
+          "title": "Can Codes Bizarre Run redeem it for me?",
+          "body": "No. This is an unofficial reference site, not a redemption service."
+        }
+      ]
+    },
+    {
+      "id": "redemption-help",
+      "title": "What to do when redemption doesn’t go through",
+      "body": "**Unconfirmed:** No exact current-version error wording or message-to-cause mapping is documented here. Use the checks below to narrow down what happened rather than assigning a meaning to a message the guide hasn’t verified.",
+      "items": [
+        {
+          "title": "The game gives no clear reason",
+          "body": "Compare what you submitted with the original code character by character. If you find a spelling difference, correct it and try again. If the spelling matches, expiration is another possibility to investigate, but a failed attempt alone doesn’t establish that the code expired."
+        },
+        {
+          "title": "Public reports disagree",
+          "body": "Compare what each report actually claims. A disagreement about whether a code works matters when you’re deciding whether to try it again. A disagreement only about the reward doesn’t explain a failed submission. For example, if the code list shows **Unconfirmed**, treat that as a reason to check the underlying reports, not as an in-game verdict."
+        },
+        {
+          "title": "Can I report a message that isn’t covered here?",
+          "body": "Yes. Use the [contact page](/contact/) and include the exact wording you saw and when it appeared. Leave out passwords and other login details."
+        }
+      ]
+    },
+    {
+      "id": "sources-and-review",
+      "title": "Sources and review",
+      "body": "The [official A Bizarre Run Roblox page](https://www.roblox.com/games/108055619068945/A-Bizarre-Run) identifies the game but isn’t a record of the redemption interface. No dated observation or named public report verifying the current menu entrance or feedback wording is documented here. **Last reviewed:** not recorded. This guide is on a weekly review schedule.",
+      "items": [
+        {
+          "title": "Is the Roblox listing public reporting?",
+          "body": "No. It’s the game’s official listing, not an independent account of a redemption attempt."
+        },
+        {
+          "title": "Does a missing review date mean the game changed?",
+          "body": "No. It means there’s no recorded review date to compare with a game update."
+        },
+        {
+          "title": "Where can I look for documented code changes?",
+          "body": "Use the [code update history](/updates/) to look for earlier records rather than treating a current listing as a change log."
+        }
+      ]
+    },
+    {
+      "id": "check-the-code-list",
+      "title": "Check the code you want to try",
+      "body": "Use the [free homepage code list](/) to check a code’s status, reported reward, source links, and last checked date. The list marks unconfirmed codes and shows conflicting reward reports side by side where applicable."
+    }
+  ]
+}

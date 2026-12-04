@@ -26,5 +26,6 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/privacy/": PrivacyPage,
   "/terms/": TermsPage,
   "/updates/": UpdatesPage,
+  "/guides/how-to-redeem/": UpdatesPage,
 };
 

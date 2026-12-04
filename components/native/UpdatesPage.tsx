@@ -2,11 +2,12 @@ import { CopyParagraphs, InlineCopy } from '@/components/site/InlineCopy';
 import { SiteFooter, SiteHeader } from '@/components/site/SiteChrome';
 import type { NativeRouteProps } from './registry';
 
-export function UpdatesPage({ content, config }: NativeRouteProps) {
+export function UpdatesPage({ content, config, route }: NativeRouteProps) {
+  const isRedemptionGuide = route.path === '/guides/how-to-redeem/';
   return (
     <>
       <SiteHeader config={config} />
-      <main id="main-content" className="wrap inner-page" tabIndex={-1}>
+      <main id="main-content" className={`wrap inner-page${isRedemptionGuide ? ' redemption-guide' : ''}`} tabIndex={-1}>
         <div className="reading">
           <header className="contact-opening updates-opening">
             <h1>{content.h1}</h1>
