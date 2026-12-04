@@ -110,7 +110,7 @@
 .lookup-pages p { font-size: 14px; color: var(--text-muted); font-variant-numeric: tabular-nums; }
 .copy-button:disabled { background: var(--surface-alt); border-color: #b6c7ca; color: var(--text-muted); }
 
-.updates-page .reading p { max-inline-size: 64ch; }
+.updates-page .reading p { max-inline-size: 54ch; }
 
 .home-gallery {
   display: grid;

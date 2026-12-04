@@ -13,7 +13,7 @@ export function UpdatesPage({ content, config, route }: NativeRouteProps) {
           <header className="contact-opening updates-opening">
             <h1>{content.h1}</h1>
             <p className="lead"><InlineCopy text={content.heroText} /></p>
-            {isUpdates && <p>Last updated: <time dateTime="2026-12-04" itemProp="dateModified">December 4, 2026</time></p>}
+            {(isUpdates || isRedemptionGuide) && <p>Last updated: <time dateTime="2026-12-04" itemProp="dateModified">December 4, 2026</time></p>}
             {content.ctas?.map(({ href, label }) => (
               <a className="button button--primary" href={href} key={href}>{label}</a>
             ))}
