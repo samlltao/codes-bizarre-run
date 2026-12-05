@@ -2,7 +2,13 @@ import { CopyParagraphs, InlineCopy } from '@/components/site/InlineCopy';
 import { SiteFooter, SiteHeader } from '@/components/site/SiteChrome';
 import type { NativeRouteProps } from './registry';
 
-export function UpdatesPage({ content, config }: NativeRouteProps) {
+export function UpdatesPage({ route, content, config }: NativeRouteProps) {
+  const revision = route.lastModified;
+  const revisionLabel = revision && new Intl.DateTimeFormat('en-US', {
+    dateStyle: 'long',
+    timeZone: 'UTC',
+  }).format(new Date(revision));
+
   return (
     <>
       <SiteHeader config={config} />
@@ -11,6 +17,9 @@ export function UpdatesPage({ content, config }: NativeRouteProps) {
           <header className="contact-opening updates-opening">
             <h1>{content.h1}</h1>
             <p className="lead"><InlineCopy text={content.heroText} /></p>
+            {revision && (
+              <p className="revision">Page last updated: <time dateTime={revision}>{revisionLabel}</time></p>
+            )}
             {content.ctas?.map(({ href, label }) => (
               <a className="button button--primary" href={href} key={href}>{label}</a>
             ))}
