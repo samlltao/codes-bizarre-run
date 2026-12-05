@@ -42,7 +42,7 @@
       "copyContractRef": "copy:98df177ec222f96529211539b85606cc7cbfb1310780a17a5fafc8aaec548ef6",
       "verdict": "not_applicable",
       "publicExposure": true,
-      "lastModified": "2026-12-01"
+      "lastModified": "2026-12-05"
     },
     {
       "path": "/contact/",
@@ -130,10 +130,10 @@
       "contentKey": "updates",
       "role": "guide",
       "title": "A Bizarre Run Codes Updates and Change History",
-      "description": "See what changed in A Bizarre Run codes, when each change was observed, and which sources support it. Check current status before redeeming in-game.",
+      "description": "No dated changes to A Bizarre Run codes are documented here. Find your code in the homepage table and check its listed status and source before redeeming.",
       "index": true,
       "navLabel": "Code updates",
-      "lastModified": "2026-12-02",
+      "lastModified": "2026-12-05",
       "canonical": "/updates/"
     }
   ],

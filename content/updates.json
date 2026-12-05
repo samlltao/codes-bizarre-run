@@ -1,59 +1,39 @@
 {
   "title": "A Bizarre Run Codes Updates and Change History",
-  "description": "See what changed in A Bizarre Run codes, when each change was observed, and which sources support it. Check current status before redeeming in-game.",
+  "description": "No dated changes to A Bizarre Run codes are documented here. Find your code in the homepage table and check its listed status and source before redeeming.",
   "h1": "A Bizarre Run Codes Updates",
-  "heroText": "No dated code change is documented in the records shown here. The last checked date is not provided, so check the homepage code table for current status before redeeming.",
+  "heroText": "No dated changes to A Bizarre Run codes are documented here. To check a code before redeeming, find it in the homepage code table and read its listed status, reported reward, and source.",
   "ctas": [
     {
       "label": "Open the code table",
-      "href": "/",
+      "href": "/#codes",
       "primary": true
     }
   ],
   "sections": [
     {
       "id": "use-this-guide",
-      "title": "Use the history in three steps",
-      "body": "Trace a code’s record, then check its current listing before you decide whether to try it.",
-      "items": [
-        {
-          "title": "Find the code",
-          "body": "Look for it in the change history below."
-        },
-        {
-          "title": "Check dated sources",
-          "body": "Open the linked sources and compare what each reported on its observation date."
-        },
-        {
-          "title": "Confirm current status",
-          "body": "Open the [homepage code table](/) to see the current status and reported reward."
-        }
-      ]
+      "title": "A dated change or an unconfirmed report?",
+      "body": "Look for dated evidence that shows what changed for the same code, such as a developer announcement or two observations that document a status or reward change. A single guide listing without that context is a report, not a change record."
     },
     {
       "id": "change-history",
-      "title": "Observed code records",
-      "body": "No code-specific before-and-after records or dated source observations are available to show here. Treat this as a record gap, not evidence that a code or reward changed.",
-      "items": [
-        {
-          "title": "Baseline",
-          "body": "No baseline code, observation date, source link, status, reward, or reason for a change is provided in the available records."
-        }
-      ]
+      "title": "What to compare when evidence is available",
+      "body": "Match the exact code, then compare the observation date, listed status, reported reward, and linked source for each report. Use the date tied to the code itself: a newer publication date alone doesn’t show that the code changed."
     },
     {
       "id": "editorial-checks",
-      "title": "How updates are checked",
-      "body": "Updates are supported by checking public evidence for each code and recording the observation date, status, reward, and reason for any change. Relevant public sources include the [official A Bizarre Run game page](https://www.roblox.com/games/108055619068945/A-Bizarre-Run) and public game guides. No dated reports from two sources, source links to specific claims, or conflicting reports are available here to compare. When reports cannot establish a code’s status, label it Unconfirmed rather than treating a claim as verified."
+      "title": "Where to look for evidence",
+      "body": "Start with the source linked for that code and check whether it supports the specific status or reward claimed. The [official A Bizarre Run game page](https://www.roblox.com/games/108055619068945/A-Bizarre-Run) is a place to look for developer announcements, not proof of a code’s status unless it addresses that code."
     },
     {
       "id": "questions",
       "title": "Questions about code updates",
-      "body": "Use these notes to interpret an update record.",
+      "body": "A code’s listed status and its reported reward answer different questions: whether it is listed as usable and what a source says it gives.",
       "items": [
         {
-          "title": "Why did a code’s status change?",
-          "body": "A status should change when new evidence supports a different result, such as a dated observation or a reported redemption outcome. The record should explain the reason; no code-specific reason is available here."
+          "title": "When should a code’s listed status change?",
+          "body": "A status should change when new evidence supports a different result. For example, a dated developer notice that names the code and says it has ended is more specific than a guide removing it without explanation."
         },
         {
           "title": "What does Unconfirmed mean?",
@@ -61,7 +41,7 @@
         },
         {
           "title": "Why might rewards differ across sources?",
-          "body": "Sources may report different rewards. Compare their dated evidence; if the conflict is unresolved, keep the code Unconfirmed rather than presenting one report as settled."
+          "body": "Sources may report different rewards for the same code. If those reports can’t be reconciled, read them as separate claims rather than counting on either reward."
         },
         {
           "title": "What does last checked mean?",
@@ -69,14 +49,14 @@
         },
         {
           "title": "How do I report a correction?",
-          "body": "Use the [contact page](/contact/) to report the code, what you found, and supporting source links. Do not include passwords or login details."
+          "body": "Use the [contact page](/contact/) to report the exact code, what you found, and supporting source links. Do not include passwords or login details."
         }
       ]
     },
     {
       "id": "check-current-codes",
       "title": "Check codes before redeeming",
-      "body": "Visit the [homepage code table](/) to check the latest listed status and copy a code to try in the game’s Codes menu."
+      "body": "Use Find code in the homepage table to pull up the exact entry. If it’s Unconfirmed, read the linked reports before deciding whether to try it in the game’s Codes menu. The table summarizes public reports; this site does not test codes in-game."
     }
   ]
 }
